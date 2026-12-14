@@ -1,0 +1,957 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#101c30">
+<title>Reflect, Reset & ACT 2027 | CA Arsh Gaur</title>
+<meta name="description" content="Take a step back, review your business journey and prepare a clear action plan for 2027. Join CA Arsh Gaur for a free live master session on 28 December.">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+
+<style>
+:root {
+  --navy: #101c30;
+  --navy2: #172944;
+  --gold: #c8a66a;
+  --cream: #f7f5f0;
+  --white: #fff;
+  --ink: #202b3a;
+  --muted: #697486;
+  --line: #e9e5dc;
+}
+
+* { box-sizing: border-box; margin: 0; padding: 0; }
+
+html { scroll-behavior: smooth; }
+
+body {
+  font-family: 'DM Sans', sans-serif;
+  color: var(--ink);
+  background: var(--cream);
+  line-height: 1.65;
+}
+
+a { text-decoration: none; color: inherit; }
+
+.container {
+  width: min(1120px, 90%);
+  margin: auto;
+}
+
+.topbar {
+  background: var(--navy);
+  color: #fff;
+  padding: 13px 0;
+  font-size: 13px;
+}
+
+.topbar .container {
+  display: flex;
+  justify-content: space-between;
+  gap: 15px;
+  flex-wrap: wrap;
+}
+
+.brand {
+  font-weight: 700;
+  letter-spacing: .5px;
+}
+
+.brand span { color: var(--gold); }
+
+.hero {
+  position: relative;
+  overflow: hidden;
+  background:
+    radial-gradient(ellipse at 85% 15%, rgba(200,166,106,.19), transparent 35%),
+    linear-gradient(125deg, #101c30 0%, #172944 70%, #203752 100%);
+  color: white;
+  padding: 95px 0 105px;
+}
+
+.hero:after {
+  content: "";
+  position: absolute;
+  width: 450px;
+  height: 450px;
+  border: 1px solid rgba(200,166,106,.15);
+  border-radius: 50%;
+  right: -170px;
+  bottom: -260px;
+  box-shadow: 0 0 0 45px rgba(200,166,106,.025),
+              0 0 0 90px rgba(200,166,106,.02);
+}
+
+.hero-grid {
+  position: relative;
+  z-index: 1;
+  display: grid;
+  grid-template-columns: 1.25fr .75fr;
+  gap: 65px;
+  align-items: center;
+}
+
+.eyebrow {
+  color: var(--gold);
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 2.5px;
+  text-transform: uppercase;
+  margin-bottom: 22px;
+}
+
+h1, h2, h3 {
+  font-family: 'Playfair Display', Georgia, serif;
+  font-weight: 600;
+  line-height: 1.15;
+}
+
+h1 {
+  font-size: clamp(43px, 6vw, 70px);
+  letter-spacing: -1.5px;
+  max-width: 680px;
+}
+
+h1 span { color: var(--gold); }
+
+.hero-copy {
+  color: #d7deea;
+  font-size: 17px;
+  max-width: 580px;
+  margin: 25px 0 30px;
+}
+
+.event-meta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-bottom: 32px;
+}
+
+.meta-item {
+  border: 1px solid rgba(255,255,255,.2);
+  border-radius: 7px;
+  padding: 10px 14px;
+  font-size: 13px;
+  color: #f0f1f4;
+}
+
+.meta-item strong {
+  display: block;
+  color: var(--gold);
+  font-size: 14px;
+}
+
+.btn {
+  display: inline-block;
+  padding: 15px 25px;
+  border-radius: 5px;
+  background: var(--gold);
+  color: #172033;
+  font-size: 14px;
+  font-weight: 700;
+  transition: .2s ease;
+  border: none;
+  cursor: pointer;
+}
+
+.btn:hover {
+  background: #e0c28c;
+  transform: translateY(-2px);
+}
+
+.hero-note {
+  color: #c8d0dd;
+  font-size: 12px;
+  margin-top: 13px;
+}
+
+.hero-card {
+  background: rgba(255,255,255,.07);
+  border: 1px solid rgba(255,255,255,.16);
+  border-radius: 12px;
+  padding: 29px;
+  backdrop-filter: blur(8px);
+}
+
+.hero-card .small-label {
+  color: var(--gold);
+  font-size: 11px;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  font-weight: 700;
+}
+
+.hero-card h3 {
+  font-size: 27px;
+  margin: 15px 0;
+}
+
+.hero-card p {
+  color: #d2d9e3;
+  font-size: 14px;
+}
+
+.hero-card .divider {
+  height: 1px;
+  background: rgba(255,255,255,.17);
+  margin: 22px 0;
+}
+
+.hero-card .host {
+  font-weight: 700;
+  color: white;
+}
+
+.hero-card .host-sub {
+  font-size: 12px;
+  color: #c3ccda;
+}
+
+section { padding: 85px 0; }
+
+.section-heading {
+  max-width: 700px;
+  margin: 0 auto 45px;
+  text-align: center;
+}
+
+.section-heading .eyebrow { margin-bottom: 14px; }
+
+.section-heading h2 {
+  font-size: clamp(31px, 4vw, 43px);
+  color: var(--navy);
+}
+
+.section-heading p {
+  color: var(--muted);
+  margin-top: 15px;
+}
+
+.intro {
+  background: #fff;
+  text-align: center;
+}
+
+.intro-content {
+  max-width: 790px;
+  margin: auto;
+}
+
+.intro-content p {
+  color: #596578;
+  font-size: 16px;
+  margin-top: 18px;
+}
+
+.pillars {
+  background: var(--cream);
+}
+
+.pillar-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+}
+
+.pillar {
+  background: white;
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  padding: 30px 26px;
+  transition: .2s ease;
+}
+
+.pillar:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 15px 35px rgba(16,28,48,.07);
+}
+
+.pillar-number {
+  color: var(--gold);
+  font-weight: 700;
+  font-size: 13px;
+  letter-spacing: 2px;
+}
+
+.pillar h3 {
+  color: var(--navy);
+  font-size: 28px;
+  margin: 15px 0 12px;
+}
+
+.pillar p {
+  font-size: 14px;
+  color: var(--muted);
+}
+
+.pillar ul {
+  list-style: none;
+  margin-top: 19px;
+}
+
+.pillar li {
+  font-size: 13px;
+  color: #4f5c6d;
+  margin: 9px 0;
+  padding-left: 18px;
+  position: relative;
+}
+
+.pillar li:before {
+  content: "—";
+  color: var(--gold);
+  position: absolute;
+  left: 0;
+}
+
+.outcomes {
+  background: white;
+}
+
+.outcome-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 15px 35px;
+  max-width: 850px;
+  margin: auto;
+}
+
+.outcome {
+  display: flex;
+  gap: 13px;
+  align-items: flex-start;
+  color: #536073;
+  font-size: 14px;
+}
+
+.check {
+  color: #b38b4e;
+  font-weight: 700;
+  font-size: 17px;
+}
+
+.audience {
+  background: #f0ede6;
+}
+
+.audience-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 55px;
+  align-items: center;
+}
+
+.audience h2 {
+  font-size: 40px;
+  color: var(--navy);
+}
+
+.audience p {
+  color: var(--muted);
+  margin-top: 16px;
+}
+
+.audience-list {
+  background: white;
+  border-radius: 10px;
+  padding: 28px;
+}
+
+.audience-list div {
+  padding: 12px 0;
+  border-bottom: 1px solid var(--line);
+  font-size: 14px;
+  color: #536073;
+}
+
+.audience-list div:last-child { border: none; }
+
+.register {
+  background: var(--navy);
+  color: white;
+}
+
+.register-grid {
+  display: grid;
+  grid-template-columns: .85fr 1.15fr;
+  gap: 65px;
+  align-items: start;
+}
+
+.register-info h2 {
+  font-size: 43px;
+  margin: 15px 0;
+}
+
+.register-info p {
+  color: #c6d0df;
+  font-size: 15px;
+}
+
+.register-info .event-line {
+  color: var(--gold);
+  margin-top: 22px;
+  font-weight: 600;
+}
+
+.form-card {
+  background: white;
+  color: var(--ink);
+  padding: 32px;
+  border-radius: 10px;
+}
+
+.form-card h3 {
+  font-size: 26px;
+  color: var(--navy);
+  margin-bottom: 6px;
+}
+
+.form-card .form-intro {
+  color: var(--muted);
+  font-size: 13px;
+  margin-bottom: 23px;
+}
+
+.form-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 15px;
+}
+
+.field { margin-bottom: 15px; }
+
+.field.full { grid-column: 1 / -1; }
+
+label {
+  display: block;
+  font-size: 12px;
+  font-weight: 700;
+  margin-bottom: 6px;
+  color: #344256;
+}
+
+input, select {
+  width: 100%;
+  padding: 13px;
+  border: 1px solid #dedfe3;
+  border-radius: 5px;
+  background: #fff;
+  color: var(--ink);
+  font: inherit;
+  font-size: 13px;
+  outline: none;
+}
+
+input:focus, select:focus {
+  border-color: var(--gold);
+  box-shadow: 0 0 0 3px rgba(200,166,106,.12);
+}
+
+.consent {
+  display: flex;
+  gap: 10px;
+  align-items: flex-start;
+  font-size: 11px;
+  color: var(--muted);
+  margin: 5px 0 20px;
+}
+
+.consent input {
+  width: auto;
+  margin-top: 3px;
+}
+
+.form-card .btn { width: 100%; }
+
+.form-note {
+  color: var(--muted);
+  font-size: 11px;
+  text-align: center;
+  margin-top: 12px;
+}
+
+#formMessage {
+  display: none;
+  margin-top: 15px;
+  background: #edf6ee;
+  color: #24643a;
+  padding: 14px;
+  border-radius: 5px;
+  font-size: 13px;
+}
+
+.faq {
+  background: white;
+}
+
+.faq-list {
+  max-width: 760px;
+  margin: auto;
+}
+
+details {
+  border-bottom: 1px solid var(--line);
+  padding: 19px 0;
+}
+
+summary {
+  color: var(--navy);
+  font-weight: 700;
+  cursor: pointer;
+  font-size: 15px;
+}
+
+details p {
+  color: var(--muted);
+  font-size: 14px;
+  padding-top: 12px;
+}
+
+.final-cta {
+  background: var(--cream);
+  text-align: center;
+}
+
+.final-cta h2 {
+  font-size: clamp(32px, 4vw, 45px);
+  color: var(--navy);
+  max-width: 700px;
+  margin: 0 auto 18px;
+}
+
+.final-cta p {
+  color: var(--muted);
+  margin-bottom: 25px;
+}
+
+footer {
+  background: #0c1727;
+  color: #aeb8c7;
+  padding: 25px 0;
+  font-size: 12px;
+  text-align: center;
+}
+
+footer strong { color: white; }
+
+@media(max-width: 800px) {
+  .hero { padding: 70px 0; }
+  .hero-grid, .audience-grid, .register-grid {
+    grid-template-columns: 1fr;
+    gap: 35px;
+  }
+  .hero-card { max-width: 480px; }
+  .pillar-grid { grid-template-columns: 1fr; }
+  .outcome-grid { grid-template-columns: 1fr; }
+  .register-info h2 { font-size: 36px; }
+}
+
+@media(max-width: 520px) {
+  .topbar .container { justify-content: center; text-align: center; }
+  .hero { padding: 58px 0; }
+  .hero-copy { font-size: 15px; }
+  section { padding: 65px 0; }
+  .form-grid { grid-template-columns: 1fr; }
+  .field.full { grid-column: auto; }
+  .form-card { padding: 23px 18px; }
+  .meta-item { flex: 1 1 40%; }
+  .audience h2 { font-size: 34px; }
+}
+</style>
+</head>
+
+<body>
+
+<div class="topbar">
+  <div class="container">
+    <div class="brand">FINAMITE <span>·</span> SOLUTIONS</div>
+    <div>FREE LIVE MASTER SESSION · 28 DECEMBER 2026</div>
+  </div>
+</div>
+
+<header class="hero">
+  <div class="container hero-grid">
+
+    <div>
+      <div class="eyebrow">A year-end business planning experience</div>
+
+      <h1>
+        Reflect.<br>
+        Reset.<br>
+        <span>ACT 2027.</span>
+      </h1>
+
+      <p class="hero-copy">
+        Before planning another year of growth, take a moment to
+        understand the business you've built, the things that need
+        to change and where you want to go next.
+      </p>
+
+      <div class="event-meta">
+        <div class="meta-item">
+          <strong>28 December 2026</strong>
+          Date
+        </div>
+        <div class="meta-item">
+          <strong>06:30 – 09:30 PM</strong>
+          Time
+        </div>
+        <div class="meta-item">
+          <strong>Live Online</strong>
+          Mode
+        </div>
+      </div>
+
+      <a href="#register" class="btn">Reserve Your Free Seat →</a>
+      <div class="hero-note">No registration fee. Just 3 hours dedicated to your business.</div>
+    </div>
+
+    <div class="hero-card">
+      <div class="small-label">Your business. Your clarity.</div>
+      <h3>Your next year deserves a better plan.</h3>
+      <p>
+        A practical session for service business owners who want
+        to step away from daily operations and think about the
+        bigger picture.
+      </p>
+      <div class="divider"></div>
+      <div class="host">CA Arsh Gaur</div>
+      <div class="host-sub">Business Profit Coach</div>
+      <div class="host-sub">Presented by Finamite Solutions</div>
+    </div>
+
+  </div>
+</header>
+
+<section class="intro">
+  <div class="container intro-content">
+    <div class="eyebrow">A moment to pause</div>
+    <h2 style="font-family:'Playfair Display';font-size:36px;color:#101c30;">
+      You've spent the year working on your business.<br>
+      Have you spent enough time thinking about it?
+    </h2>
+    <p>
+      Between clients, team responsibilities, operations and everyday
+      decisions, business owners rarely get the space to review their
+      own progress. The end of the year is a good opportunity to pause,
+      look at the bigger picture and decide what deserves your attention next.
+    </p>
+  </div>
+</section>
+
+<section class="pillars">
+  <div class="container">
+    <div class="section-heading">
+      <div class="eyebrow">The three pillars</div>
+      <h2>Three steps. One clearer direction.</h2>
+      <p>
+        The session is built around three simple stages that help
+        you move from reflection to practical action.
+      </p>
+    </div>
+
+    <div class="pillar-grid">
+
+      <div class="pillar">
+        <div class="pillar-number">01 / LOOK BACK</div>
+        <h3>REFLECT</h3>
+        <p>Understand where your business stands today.</p>
+        <ul>
+          <li>Review your 2026 journey.</li>
+          <li>Recognise achievements and challenges.</li>
+          <li>Identify what worked and what didn't.</li>
+        </ul>
+      </div>
+
+      <div class="pillar">
+        <div class="pillar-number">02 / THINK AGAIN</div>
+        <h3>RESET</h3>
+        <p>Rethink what deserves your time and attention.</p>
+        <ul>
+          <li>Revisit your business priorities.</li>
+          <li>Identify what to stop, start and continue.</li>
+          <li>Recognise areas that need a new approach.</li>
+        </ul>
+      </div>
+
+      <div class="pillar">
+        <div class="pillar-number">03 / MOVE FORWARD</div>
+        <h3>ACT</h3>
+        <p>Turn your intentions into a practical plan.</p>
+        <ul>
+          <li>Set your business priorities for 2027.</li>
+          <li>Identify key areas of action.</li>
+          <li>Prepare your first 90-day roadmap.</li>
+        </ul>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<section class="outcomes">
+  <div class="container">
+    <div class="section-heading">
+      <div class="eyebrow">What you'll work towards</div>
+      <h2>Leave with more clarity about what comes next.</h2>
+      <p>
+        The objective is not to create another long list of goals.
+        It is to identify the things that genuinely matter.
+      </p>
+    </div>
+
+    <div class="outcome-grid">
+      <div class="outcome"><span class="check">✓</span> A clearer understanding of your 2026 business performance.</div>
+      <div class="outcome"><span class="check">✓</span> Your important business challenges and bottlenecks.</div>
+      <div class="outcome"><span class="check">✓</span> A Stop–Start–Continue list for your business.</div>
+      <div class="outcome"><span class="check">✓</span> Three key priorities for the coming year.</div>
+      <div class="outcome"><span class="check">✓</span> A practical direction for your first 90 days.</div>
+      <div class="outcome"><span class="check">✓</span> A more intentional approach to business planning.</div>
+    </div>
+  </div>
+</section>
+
+<section class="audience">
+  <div class="container audience-grid">
+    <div>
+      <div class="eyebrow">Who should join?</div>
+      <h2>For business owners who want to build with more clarity.</h2>
+      <p>
+        Whether you've been running your business for a few years
+        or have already built a growing team, taking time to review
+        your direction is always valuable.
+      </p>
+    </div>
+
+    <div class="audience-list">
+      <div>Service business owners and entrepreneurs.</div>
+      <div>Consultants and professional service providers.</div>
+      <div>Agency, IT and technology business owners.</div>
+      <div>Architects and interior design businesses.</div>
+      <div>Hospitality, healthcare and other service businesses.</div>
+      <div>Business owners looking for better systems, profitability and productivity.</div>
+    </div>
+  </div>
+</section>
+
+<section class="register" id="register">
+  <div class="container register-grid">
+
+    <div class="register-info">
+      <div class="eyebrow">Your next move starts here</div>
+      <h2>Give your business three hours.</h2>
+      <p>
+        Take this opportunity to pause, reflect on your journey
+        and prepare for the year ahead.
+      </p>
+      <div class="event-line">
+        28 December 2026<br>
+        06:30 PM – 09:30 PM<br>
+        Live Online · Free Registration
+      </div>
+    </div>
+
+    <div class="form-card">
+      <h3>Reserve Your Free Seat</h3>
+      <p class="form-intro">Fill in your details to confirm your registration.</p>
+
+      <form id="registrationForm">
+        <div class="form-grid">
+
+          <div class="field">
+            <label for="name">Full Name *</label>
+            <input id="name" name="name" type="text" placeholder="Your full name" required>
+          </div>
+
+          <div class="field">
+            <label for="phone">WhatsApp Number *</label>
+            <input id="phone" name="phone" type="tel"
+              placeholder="10-digit mobile number"
+              pattern="[0-9+\-\s]{10,16}" required>
+          </div>
+
+          <div class="field full">
+            <label for="email">Email Address *</label>
+            <input id="email" name="email" type="email"
+              placeholder="you@example.com" required>
+          </div>
+
+          <div class="field full">
+            <label for="business">Business / Firm Name *</label>
+            <input id="business" name="business" type="text"
+              placeholder="Your business name" required>
+          </div>
+
+          <div class="field">
+            <label for="industry">Industry *</label>
+            <select id="industry" name="industry" required>
+              <option value="">Select industry</option>
+              <option>Consulting / Professional Services</option>
+              <option>Architecture / Interior Design</option>
+              <option>Marketing / Creative Agency</option>
+              <option>IT / SaaS / Technology</option>
+              <option>CA / Legal / Financial Services</option>
+              <option>Hospitality / Restaurant / Hotel</option>
+              <option>Healthcare / Wellness</option>
+              <option>Other Services</option>
+            </select>
+          </div>
+
+          <div class="field">
+            <label for="city">City *</label>
+            <input id="city" name="city" type="text"
+              placeholder="Your city" required>
+          </div>
+
+          <div class="field">
+            <label for="turnover">Monthly Turnover</label>
+            <select id="turnover" name="turnover">
+              <option value="">Select range</option>
+              <option>Below ₹2 lakh</option>
+              <option>₹2–5 lakh</option>
+              <option>₹5–10 lakh</option>
+              <option>₹10–20 lakh</option>
+              <option>₹20–50 lakh</option>
+              <option>Above ₹50 lakh</option>
+            </select>
+          </div>
+
+          <div class="field">
+            <label for="team">Team Size</label>
+            <select id="team" name="team">
+              <option value="">Select team size</option>
+              <option>Just me</option>
+              <option>2–5 people</option>
+              <option>6–10 people</option>
+              <option>11–20 people</option>
+              <option>21–50 people</option>
+              <option>Above 50 people</option>
+            </select>
+          </div>
+
+        </div>
+
+        <label class="consent">
+          <input type="checkbox" name="consent" required>
+          <span>I agree to receive event-related updates and joining information on WhatsApp and email.</span>
+        </label>
+
+        <button class="btn" type="submit" id="submitBtn">
+          Confirm My Free Registration →
+        </button>
+
+        <div id="formMessage" role="status"></div>
+        <div class="form-note">Your information will be used for event registration and related updates.</div>
+      </form>
+    </div>
+  </div>
+</section>
+
+<section class="faq">
+  <div class="container">
+    <div class="section-heading">
+      <div class="eyebrow">A few common questions</div>
+      <h2>Before you register</h2>
+    </div>
+
+    <div class="faq-list">
+      <details>
+        <summary>Is the session really free?</summary>
+        <p>Yes. Registration and participation in Reflect, Reset & ACT 2027 are absolutely free.</p>
+      </details>
+
+      <details>
+        <summary>Who can attend this session?</summary>
+        <p>The session is designed for service business owners, entrepreneurs and professionals who want to review their business and prepare for 2027.</p>
+      </details>
+
+      <details>
+        <summary>Will the session be online?</summary>
+        <p>Yes. The session will be conducted live online through Zoom. Joining details will be shared with registered participants.</p>
+      </details>
+
+      <details>
+        <summary>Do I need to prepare anything?</summary>
+        <p>You can simply bring a notebook, a pen and an open mind. It will also help to think about your business achievements and challenges in 2026.</p>
+      </details>
+
+      <details>
+        <summary>Will I receive the joining link?</summary>
+        <p>Yes. The Zoom joining link and event reminders will be shared with you through the contact details provided during registration.</p>
+      </details>
+    </div>
+  </div>
+</section>
+
+<section class="final-cta">
+  <div class="container">
+    <div class="eyebrow">Make time for your business</div>
+    <h2>Don't just enter another year. Enter it with a clearer direction.</h2>
+    <p>28 December 2026 · 06:30 PM – 09:30 PM</p>
+    <a href="#register" class="btn">Reserve Your Free Seat →</a>
+  </div>
+</section>
+
+<footer>
+  <div class="container">
+    <strong>CA Arsh Gaur</strong> · Finamite Solutions<br>
+    © 2026 Finamite Solutions. All rights reserved.
+  </div>
+</footer>
+
+<script>
+const form = document.getElementById('registrationForm');
+const message = document.getElementById('formMessage');
+const button = document.getElementById('submitBtn');
+
+/*
+  IMPORTANT:
+  Connect your Google Apps Script, CRM or form backend here.
+  Do not publish this page as a working registration form
+  until the endpoint is configured and tested.
+*/
+const FORM_ENDPOINT = "";
+
+form.addEventListener('submit', async function(e) {
+  e.preventDefault();
+
+  if (!form.reportValidity()) return;
+
+  if (!FORM_ENDPOINT) {
+    message.style.display = 'block';
+    message.textContent =
+      'The registration form is ready, but the registration system has not yet been connected. Please configure the form endpoint before publishing.';
+    return;
+  }
+
+  button.disabled = true;
+  button.textContent = 'Submitting...';
+
+  try {
+    const formData = new FormData(form);
+    const response = await fetch(FORM_ENDPOINT, {
+      method: 'POST',
+      body: formData
+    });
+
+    if (!response.ok) throw new Error('Submission failed');
+
+    window.location.href = 'thank-you.html';
+
+  } catch (error) {
+    message.style.display = 'block';
+    message.textContent =
+      'We could not submit your registration. Please try again.';
+    button.disabled = false;
+    button.textContent = 'Confirm My Free Registration →';
+  }
+});
+</script>
+
+</body>
+</html>
