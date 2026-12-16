@@ -523,7 +523,6 @@ footer strong{color:#fff}
           <div class="field"><label for="name">Full Name *</label><input id="name" name="name" type="text" placeholder="Your full name" required></div>
           <div class="field"><label for="phone">WhatsApp Number *</label><input id="phone" name="phone" type="tel" placeholder="10-digit mobile number" pattern="[0-9+\-\s]{10,16}" required></div>
           <div class="field full"><label for="email">Email Address *</label><input id="email" name="email" type="email" placeholder="you@example.com" required></div>
-          <div class="field full"><label for="business">Business / Firm Name (Optional)</label><input id="business" name="business" type="text" placeholder="Your business or firm name"></div>
           <div class="field">
             <label for="industry">Industry (Optional)</label>
             <select id="industry" name="industry">
@@ -538,7 +537,6 @@ footer strong{color:#fff}
               <option>Other Services</option>
             </select>
           </div>
-          <div class="field"><label for="city">City (Optional)</label><input id="city" name="city" type="text" placeholder="Your city"></div>
           <div class="field">
             <label for="turnover">Monthly Turnover (Optional)</label>
             <select id="turnover" name="turnover">
@@ -549,18 +547,6 @@ footer strong{color:#fff}
               <option>₹10–20 lakh</option>
               <option>₹20–50 lakh</option>
               <option>Above ₹50 lakh</option>
-            </select>
-          </div>
-          <div class="field">
-            <label for="team">Team Size (Optional)</label>
-            <select id="team" name="team">
-              <option value="">Select team size</option>
-              <option>Just me</option>
-              <option>2–5 people</option>
-              <option>6–10 people</option>
-              <option>11–20 people</option>
-              <option>21–50 people</option>
-              <option>Above 50 people</option>
             </select>
           </div>
         </div>
@@ -699,7 +685,7 @@ document.querySelectorAll('.faq-btn').forEach(btn=>{
 
 // registration form
 const form=$('#registrationForm'), message=$('#formMessage'), button=$('#submitBtn');
-const FORM_ENDPOINT="https://script.google.com/macros/s/AKfycbxsGCde4Fy80Jb9vMp7xLzpFlORAmsdm75ZuqU9a_5HhSndcv14ria0JWbTyX0W8sU2CQ/exec";
+const FORM_ENDPOINT="https://script.google.com/macros/s/AKfycbz-F2Qb1__Px7J7g5PivvhIlEI5kX56zweH5SoAtIk-Su4LMmumm8X3ni5lrzzsfaC71g/exec";
 form.addEventListener('submit',async e=>{
   e.preventDefault();
   if(!form.reportValidity()) return;
