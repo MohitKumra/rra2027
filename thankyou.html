@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <meta name="theme-color" content="#0f1b2e">
 <title>Registration Confirmed | Reflect, Reset & ACT 2027</title>
-<meta name="description" content="Your free seat for Reflect, Reset & ACT 2027 with CA Arsh Gaur is confirmed.">
+<meta name="description" content="Your FREE seat for Reflect, Reset & ACT 2027 with CA Arsh Gaur is confirmed.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Lora:ital,wght@0,500;0,600;0,700;1,500&display=swap" rel="stylesheet">
@@ -21,7 +21,7 @@
 body{
   font-family:var(--sans);
   color:#fff;
-  min-height:100vh;
+  min-height:100dvh;
   display:flex;
   flex-direction:column;
   background:linear-gradient(160deg,#0a1424 0%,var(--ink) 45%,var(--dusk) 80%,#3a3568 100%);
@@ -40,13 +40,12 @@ a{text-decoration:none;color:inherit}
 }
 .topbar .container{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
 .brand{font-weight:700;letter-spacing:.14em}
-.brand i{color:var(--dawn);font-style:normal}
 
 main{
   flex:1;
   display:flex;
   align-items:center;
-  padding:56px 0 72px;
+  padding:48px 0 64px;
   position:relative;
   overflow:hidden;
 }
@@ -59,14 +58,20 @@ main{
   position:relative;
   z-index:1;
   background:rgba(255,255,255,.06);
-  border:1px solid rgba(242,211,166,.35);
+  border:1px solid rgba(242,211,166,.4);
   border-radius:24px;
-  padding:46px 40px;
+  padding:42px 38px;
   backdrop-filter:blur(12px);
   box-shadow:0 32px 75px rgba(3,8,18,.5);
   animation:up .8s var(--ease) both;
 }
 @keyframes up{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:none}}
+
+.check-icon{
+  display:none;
+  width:42px;height:42px;margin:0 auto 12px;
+  color:var(--dawn2);
+}
 
 .check-pill{
   display:inline-flex;align-items:center;gap:8px;
@@ -74,23 +79,29 @@ main{
   border:1px solid rgba(242,211,166,.45);
   color:var(--dawn2);
   font-size:12.5px;font-weight:600;letter-spacing:.04em;text-transform:uppercase;
-  padding:7px 14px;border-radius:999px;margin-bottom:20px;
+  padding:7px 14px;border-radius:999px;margin-bottom:18px;
 }
 
 h1{
   font-family:var(--serif);
-  font-size:clamp(32px,4.5vw,48px);
+  font-size:clamp(32px,4.5vw,46px);
   font-weight:600;
   line-height:1.12;
-  margin-bottom:14px;
+  margin-bottom:10px;
 }
-.lead{color:#d2dae7;font-size:16px;max-width:640px;line-height:1.65;margin-bottom:28px}
+.welcome-line{
+  font-size:17px;
+  font-weight:600;
+  color:#fff;
+  margin-bottom:12px;
+}
+.lead{color:#d2dae7;font-size:15.5px;max-width:640px;line-height:1.65;margin-bottom:26px}
 
 .event-strip{
   display:grid;
   grid-template-columns:repeat(3,1fr);
   gap:12px;
-  margin-bottom:30px;
+  margin-bottom:26px;
 }
 .ev-box{
   background:rgba(255,255,255,.05);
@@ -106,19 +117,19 @@ h1{
   background:var(--paper);
   color:var(--text);
   border-radius:16px;
-  padding:26px 28px;
-  margin-bottom:28px;
+  padding:24px 26px;
+  margin-bottom:26px;
 }
 .steps h2{
   font-family:var(--serif);
   font-size:21px;
   color:var(--ink);
-  margin-bottom:14px;
+  margin-bottom:12px;
 }
 .steps ul{list-style:none}
 .steps li{
   display:flex;gap:14px;align-items:flex-start;
-  padding:10px 0;
+  padding:9px 0;
   border-bottom:1px solid var(--line);
   font-size:14.5px;
   color:#46546a;
@@ -131,22 +142,73 @@ h1{
   font-size:12.5px;font-weight:700;
 }
 
+.community-prompt{
+  color:#e2e8f2;
+  font-size:14.5px;
+  margin-bottom:16px;
+}
+
 .actions{display:flex;flex-wrap:wrap;gap:14px;align-items:center}
 .btn{
-  display:inline-block;padding:14px 26px;border-radius:999px;font-weight:600;font-size:14.5px;
+  display:inline-flex;align-items:center;justify-content:center;gap:8px;
+  padding:14px 26px;border-radius:999px;font-weight:700;font-size:14.5px;
   color:var(--ink);background:linear-gradient(135deg,var(--dawn2),var(--dawn) 55%,var(--rose));
   box-shadow:0 10px 26px rgba(232,184,122,.28);transition:transform .25s var(--ease);
 }
 .btn:hover{transform:translateY(-2px)}
-.note{font-size:13px;color:#b9c3d4}
+.btn-ghost{
+  display:inline-flex;align-items:center;justify-content:center;
+  padding:13px 22px;border-radius:999px;font-weight:600;font-size:14px;
+  color:#e9edf4;border:1px solid rgba(255,255,255,.22);
+  transition:border-color .25s,background .25s;
+}
+.btn-ghost:hover{border-color:var(--dawn);background:rgba(255,255,255,.06)}
 
-footer{background:#0a1424;color:#9aa6b8;padding:22px 0;font-size:13px;text-align:center}
+.host-mobile{display:none}
+footer{background:#0a1424;color:#9aa6b8;padding:20px 0;font-size:13px;text-align:center}
 footer strong{color:#fff}
 
+/* Single-screen centered mobile card */
 @media(max-width:680px){
-  .card{padding:30px 22px}
-  .event-strip{grid-template-columns:1fr}
-  .steps{padding:22px 18px}
+  .topbar, .steps, footer, .check-pill, .btn-ghost{display:none}
+  main{padding:16px 0}
+  .container{width:min(420px,92%)}
+  .card{
+    text-align:center;
+    padding:28px 22px 24px;
+    border-radius:20px;
+    border:1px solid rgba(242,211,166,.45);
+  }
+  .check-icon{display:block}
+  h1{font-size:32px;color:var(--dawn2);margin-bottom:8px}
+  .welcome-line{font-size:16px;margin-bottom:12px}
+  .lead{font-size:14px;line-height:1.55;margin-bottom:18px}
+  .event-strip{
+    grid-template-columns:1fr;
+    gap:4px;
+    background:rgba(255,255,255,.05);
+    border:1px solid rgba(255,255,255,.12);
+    border-radius:14px;
+    padding:14px 16px;
+    margin-bottom:18px;
+  }
+  .ev-box{
+    background:none;border:0;padding:2px 0;
+    font-size:14px;color:#e9edf4;
+  }
+  .ev-box span.lbl{display:none}
+  .ev-box:first-child strong{color:var(--dawn2);font-size:15px}
+  .ev-box strong{font-weight:600;font-size:14px;margin:0}
+  .community-prompt{font-size:13.5px;line-height:1.5;margin-bottom:16px}
+  .actions{flex-direction:column;gap:10px}
+  .btn{width:100%;border-radius:12px;padding:14px 20px}
+  .host-mobile{
+    display:block;
+    margin-top:18px;
+    font-size:12px;
+    color:#b9c3d4;
+    line-height:1.5;
+  }
 }
 </style>
 </head>
@@ -154,7 +216,7 @@ footer strong{color:#fff}
 
 <div class="topbar">
   <div class="container">
-    <div class="brand">FINAMITE <i>·</i> SOLUTIONS</div>
+    <div class="brand">FINAMITE SOLUTIONS</div>
     <div>Reflect, Reset &amp; ACT 2027</div>
   </div>
 </div>
@@ -163,32 +225,43 @@ footer strong{color:#fff}
   <div class="glow"></div>
   <div class="container">
     <div class="card">
+      <svg class="check-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
       <div class="check-pill">✓ Registration Confirmed</div>
-      <h1 id="heading">You’re registered for Reflect, Reset &amp; ACT 2027.</h1>
+
+      <h1 id="heading">You're In!</h1>
+      <div class="welcome-line">Welcome to Reflect &bull; Reset &bull; ACT 2027</div>
       <p class="lead">
-        Thank you for reserving your free seat. We look forward to spending three
-        meaningful hours with you and CA Arsh Gaur to reflect on 2026 and design a
-        clear, intentional 2027.
+        Your registration is confirmed! We're excited to have you join CA Arsh Gaur
+        for three meaningful hours of reflection, growth and action.
       </p>
 
       <div class="event-strip">
-        <div class="ev-box"><strong>28 December 2026</strong>Date</div>
-        <div class="ev-box"><strong>6:30–9:30 PM IST</strong>Live Workshop Time</div>
-        <div class="ev-box"><strong>Live on Zoom</strong>Joining link via WhatsApp &amp; Email</div>
+        <div class="ev-box"><strong>28th December, 2026</strong><span class="lbl">Date</span></div>
+        <div class="ev-box"><strong>6:30 PM – 9:30 PM IST</strong><span class="lbl">Live Workshop Time</span></div>
+        <div class="ev-box"><strong>Live on Zoom</strong><span class="lbl">Joining link via WhatsApp &amp; Email</span></div>
       </div>
 
       <div class="steps">
-        <h2>What happens next</h2>
+        <h2>What Happens Next</h2>
         <ul>
-          <li><span class="num">1</span><span><strong>Watch your WhatsApp &amp; Email:</strong> Your registration confirmation, reminders, and Zoom joining link will be sent to the contact details you provided.</span></li>
-          <li><span class="num">2</span><span><strong>Get your 17-page workbook:</strong> You will receive your complimentary personal workbook before the session. We recommend printing it out and keeping a pen handy.</span></li>
-          <li><span class="num">3</span><span><strong>Block your calendar:</strong> Set aside <strong>28 December, 6:30–9:30 PM IST</strong> in a quiet space where you can focus on yourself.</span></li>
+          <li><span class="num">1</span><span><strong>Join the WhatsApp Community:</strong> Get instant workshop updates, event reminders, and your Zoom joining link in one place.</span></li>
+          <li><span class="num">2</span><span><strong>Get Your 17-Page Workbook:</strong> You will receive your complimentary personal workbook before the session. Print it out and keep a pen handy.</span></li>
+          <li><span class="num">3</span><span><strong>Block Your Calendar:</strong> Reserve <strong>28 December, 6:30–9:30 PM IST</strong> in a quiet space where you can focus on yourself.</span></li>
         </ul>
       </div>
 
+      <p class="community-prompt">
+        One last step! Join our WhatsApp Community to receive important updates and session reminders.
+      </p>
+
       <div class="actions">
-        <a href="index.html" class="btn">← Back to Workshop Page</a>
-        <span class="note">Hosted by CA Arsh Gaur · Finamite Solutions</span>
+        <a href="https://chat.whatsapp.com/IeJK0aZPgZdDdbwi4WZvA0" target="_blank" rel="noopener noreferrer" class="btn">Join WhatsApp Community →</a>
+        <a href="index.html" class="btn-ghost">← Back to Workshop Page</a>
+      </div>
+
+      <div class="host-mobile">
+        Hosted by CA Arsh Gaur (Business Profit Coach)<br>
+        Finamite Solutions
       </div>
     </div>
   </div>
@@ -203,7 +276,7 @@ const params = new URLSearchParams(window.location.search);
 const name = (params.get('name') || '').trim();
 if (name) {
   const first = name.split(/\s+/)[0];
-  document.getElementById('heading').textContent = `Thank you, ${first}! Your seat is confirmed.`;
+  document.getElementById('heading').textContent = `You're In, ${first}!`;
 }
 </script>
 </body>
