@@ -3,793 +3,503 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="theme-color" content="#101c30">
+<meta name="theme-color" content="#0f1b2e">
 <title>Reflect, Reset & ACT 2027 | CA Arsh Gaur</title>
-<meta name="description" content="Take a step back, review your business journey and prepare a clear action plan for 2027. Join CA Arsh Gaur for a free live master session on 28 December.">
-
+<meta name="description" content="Give yourself three hours to reflect on 2026, reset your priorities, and consciously create a meaningful 2027. Join CA Arsh Gaur for a free live workshop on 28 December 2026.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
-
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Lora:ital,wght@0,500;0,600;0,700;1,500&display=swap" rel="stylesheet">
 <style>
-:root {
-  --navy: #101c30;
-  --navy2: #172944;
-  --gold: #c8a66a;
-  --cream: #f7f5f0;
-  --white: #fff;
-  --ink: #202b3a;
-  --muted: #697486;
-  --line: #e9e5dc;
-}
-
-* { box-sizing: border-box; margin: 0; padding: 0; }
-
-html { scroll-behavior: smooth; }
-
-body {
-  font-family: 'DM Sans', sans-serif;
-  color: var(--ink);
-  background: var(--cream);
-  line-height: 1.65;
-}
-
-a { text-decoration: none; color: inherit; }
-
-.container {
-  width: min(1120px, 90%);
-  margin: auto;
-}
-
-.topbar {
-  background: var(--navy);
-  color: #fff;
-  padding: 13px 0;
-  font-size: 13px;
-}
-
-.topbar .container {
-  display: flex;
-  justify-content: space-between;
-  gap: 15px;
-  flex-wrap: wrap;
-}
-
-.brand {
-  font-weight: 700;
-  letter-spacing: .5px;
-}
-
-.brand span { color: var(--gold); }
-
-.hero {
-  position: relative;
-  overflow: hidden;
-  background:
-    radial-gradient(ellipse at 85% 15%, rgba(200,166,106,.19), transparent 35%),
-    linear-gradient(125deg, #101c30 0%, #172944 70%, #203752 100%);
-  color: white;
-  padding: 95px 0 105px;
-}
-
-.hero:after {
-  content: "";
-  position: absolute;
-  width: 450px;
-  height: 450px;
-  border: 1px solid rgba(200,166,106,.15);
-  border-radius: 50%;
-  right: -170px;
-  bottom: -260px;
-  box-shadow: 0 0 0 45px rgba(200,166,106,.025),
-              0 0 0 90px rgba(200,166,106,.02);
-}
-
-.hero-grid {
-  position: relative;
-  z-index: 1;
-  display: grid;
-  grid-template-columns: 1.25fr .75fr;
-  gap: 65px;
-  align-items: center;
-}
-
-.eyebrow {
-  color: var(--gold);
-  font-size: 12px;
-  font-weight: 700;
-  letter-spacing: 2.5px;
-  text-transform: uppercase;
-  margin-bottom: 22px;
-}
-
-h1, h2, h3 {
-  font-family: 'Playfair Display', Georgia, serif;
-  font-weight: 600;
-  line-height: 1.15;
-}
-
-h1 {
-  font-size: clamp(43px, 6vw, 70px);
-  letter-spacing: -1.5px;
-  max-width: 680px;
-}
-
-h1 span { color: var(--gold); }
-
-.hero-copy {
-  color: #d7deea;
-  font-size: 17px;
-  max-width: 580px;
-  margin: 25px 0 30px;
-}
-
-.event-meta {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 12px;
-  margin-bottom: 32px;
-}
-
-.meta-item {
-  border: 1px solid rgba(255,255,255,.2);
-  border-radius: 7px;
-  padding: 10px 14px;
-  font-size: 13px;
-  color: #f0f1f4;
-}
-
-.meta-item strong {
-  display: block;
-  color: var(--gold);
-  font-size: 14px;
-}
-
-.btn {
-  display: inline-block;
-  padding: 15px 25px;
-  border-radius: 5px;
-  background: var(--gold);
-  color: #172033;
-  font-size: 14px;
-  font-weight: 700;
-  transition: .2s ease;
-  border: none;
-  cursor: pointer;
-}
-
-.btn:hover {
-  background: #e0c28c;
-  transform: translateY(-2px);
-}
-
-.hero-note {
-  color: #c8d0dd;
-  font-size: 12px;
-  margin-top: 13px;
-}
-
-.hero-card {
-  background: rgba(255,255,255,.07);
-  border: 1px solid rgba(255,255,255,.16);
-  border-radius: 12px;
-  padding: 29px;
-  backdrop-filter: blur(8px);
-}
-
-.hero-card .small-label {
-  color: var(--gold);
-  font-size: 11px;
-  text-transform: uppercase;
-  letter-spacing: 2px;
-  font-weight: 700;
-}
-
-.hero-card h3 {
-  font-size: 27px;
-  margin: 15px 0;
-}
-
-.hero-card p {
-  color: #d2d9e3;
-  font-size: 14px;
-}
-
-.hero-card .divider {
-  height: 1px;
-  background: rgba(255,255,255,.17);
-  margin: 22px 0;
-}
-
-.hero-card .host {
-  font-weight: 700;
-  color: white;
-}
-
-.hero-card .host-sub {
-  font-size: 12px;
-  color: #c3ccda;
-}
-
-section { padding: 85px 0; }
-
-.section-heading {
-  max-width: 700px;
-  margin: 0 auto 45px;
-  text-align: center;
-}
-
-.section-heading .eyebrow { margin-bottom: 14px; }
-
-.section-heading h2 {
-  font-size: clamp(31px, 4vw, 43px);
-  color: var(--navy);
-}
-
-.section-heading p {
-  color: var(--muted);
-  margin-top: 15px;
-}
-
-.intro {
-  background: #fff;
-  text-align: center;
-}
-
-.intro-content {
-  max-width: 790px;
-  margin: auto;
-}
-
-.intro-content p {
-  color: #596578;
-  font-size: 16px;
-  margin-top: 18px;
-}
-
-.pillars {
-  background: var(--cream);
-}
-
-.pillar-grid {
-  display: grid;
-  grid-template-columns: repeat(3, 1fr);
-  gap: 20px;
-}
-
-.pillar {
-  background: white;
-  border: 1px solid var(--line);
-  border-radius: 10px;
-  padding: 30px 26px;
-  transition: .2s ease;
-}
-
-.pillar:hover {
-  transform: translateY(-4px);
-  box-shadow: 0 15px 35px rgba(16,28,48,.07);
-}
-
-.pillar-number {
-  color: var(--gold);
-  font-weight: 700;
-  font-size: 13px;
-  letter-spacing: 2px;
-}
-
-.pillar h3 {
-  color: var(--navy);
-  font-size: 28px;
-  margin: 15px 0 12px;
-}
-
-.pillar p {
-  font-size: 14px;
-  color: var(--muted);
-}
-
-.pillar ul {
-  list-style: none;
-  margin-top: 19px;
-}
-
-.pillar li {
-  font-size: 13px;
-  color: #4f5c6d;
-  margin: 9px 0;
-  padding-left: 18px;
-  position: relative;
-}
-
-.pillar li:before {
-  content: "—";
-  color: var(--gold);
-  position: absolute;
-  left: 0;
-}
-
-.outcomes {
-  background: white;
-}
-
-.outcome-grid {
-  display: grid;
-  grid-template-columns: repeat(2, 1fr);
-  gap: 15px 35px;
-  max-width: 850px;
-  margin: auto;
-}
-
-.outcome {
-  display: flex;
-  gap: 13px;
-  align-items: flex-start;
-  color: #536073;
-  font-size: 14px;
-}
-
-.check {
-  color: #b38b4e;
-  font-weight: 700;
-  font-size: 17px;
-}
-
-.audience {
-  background: #f0ede6;
-}
-
-.audience-grid {
-  display: grid;
-  grid-template-columns: 1fr 1fr;
-  gap: 55px;
-  align-items: center;
-}
-
-.audience h2 {
-  font-size: 40px;
-  color: var(--navy);
-}
-
-.audience p {
-  color: var(--muted);
-  margin-top: 16px;
-}
-
-.audience-list {
-  background: white;
-  border-radius: 10px;
-  padding: 28px;
-}
-
-.audience-list div {
-  padding: 12px 0;
-  border-bottom: 1px solid var(--line);
-  font-size: 14px;
-  color: #536073;
-}
-
-.audience-list div:last-child { border: none; }
-
-.register {
-  background: var(--navy);
-  color: white;
-}
-
-.register-grid {
-  display: grid;
-  grid-template-columns: .85fr 1.15fr;
-  gap: 65px;
-  align-items: start;
-}
-
-.register-info h2 {
-  font-size: 43px;
-  margin: 15px 0;
-}
-
-.register-info p {
-  color: #c6d0df;
-  font-size: 15px;
-}
-
-.register-info .event-line {
-  color: var(--gold);
-  margin-top: 22px;
-  font-weight: 600;
-}
-
-.form-card {
-  background: white;
-  color: var(--ink);
-  padding: 32px;
-  border-radius: 10px;
-}
-
-.form-card h3 {
-  font-size: 26px;
-  color: var(--navy);
-  margin-bottom: 6px;
-}
-
-.form-card .form-intro {
-  color: var(--muted);
-  font-size: 13px;
-  margin-bottom: 23px;
-}
-
-.form-grid {
-  display: grid;
-  grid-template-columns: 1fr 1fr;
-  gap: 15px;
-}
-
-.field { margin-bottom: 15px; }
-
-.field.full { grid-column: 1 / -1; }
-
-label {
-  display: block;
-  font-size: 12px;
-  font-weight: 700;
-  margin-bottom: 6px;
-  color: #344256;
-}
-
-input, select {
-  width: 100%;
-  padding: 13px;
-  border: 1px solid #dedfe3;
-  border-radius: 5px;
-  background: #fff;
-  color: var(--ink);
-  font: inherit;
-  font-size: 13px;
-  outline: none;
-}
-
-input:focus, select:focus {
-  border-color: var(--gold);
-  box-shadow: 0 0 0 3px rgba(200,166,106,.12);
-}
-
-.consent {
-  display: flex;
-  gap: 10px;
-  align-items: flex-start;
-  font-size: 11px;
-  color: var(--muted);
-  margin: 5px 0 20px;
-}
-
-.consent input {
-  width: auto;
-  margin-top: 3px;
-}
-
-.form-card .btn { width: 100%; }
-
-.form-note {
-  color: var(--muted);
-  font-size: 11px;
-  text-align: center;
-  margin-top: 12px;
-}
-
-#formMessage {
-  display: none;
-  margin-top: 15px;
-  background: #edf6ee;
-  color: #24643a;
-  padding: 14px;
-  border-radius: 5px;
-  font-size: 13px;
-}
-
-.faq {
-  background: white;
-}
-
-.faq-list {
-  max-width: 760px;
-  margin: auto;
-}
-
-details {
-  border-bottom: 1px solid var(--line);
-  padding: 19px 0;
-}
-
-summary {
-  color: var(--navy);
-  font-weight: 700;
-  cursor: pointer;
-  font-size: 15px;
-}
-
-details p {
-  color: var(--muted);
-  font-size: 14px;
-  padding-top: 12px;
-}
-
-.final-cta {
-  background: var(--cream);
-  text-align: center;
-}
-
-.final-cta h2 {
-  font-size: clamp(32px, 4vw, 45px);
-  color: var(--navy);
-  max-width: 700px;
-  margin: 0 auto 18px;
-}
-
-.final-cta p {
-  color: var(--muted);
-  margin-bottom: 25px;
-}
-
-footer {
-  background: #0c1727;
-  color: #aeb8c7;
-  padding: 25px 0;
-  font-size: 12px;
-  text-align: center;
-}
-
-footer strong { color: white; }
-
-@media(max-width: 800px) {
-  .hero { padding: 70px 0; }
-  .hero-grid, .audience-grid, .register-grid {
-    grid-template-columns: 1fr;
-    gap: 35px;
-  }
-  .hero-card { max-width: 480px; }
-  .pillar-grid { grid-template-columns: 1fr; }
-  .outcome-grid { grid-template-columns: 1fr; }
-  .register-info h2 { font-size: 36px; }
-}
-
-@media(max-width: 520px) {
-  .topbar .container { justify-content: center; text-align: center; }
-  .hero { padding: 58px 0; }
-  .hero-copy { font-size: 15px; }
-  section { padding: 65px 0; }
-  .form-grid { grid-template-columns: 1fr; }
-  .field.full { grid-column: auto; }
-  .form-card { padding: 23px 18px; }
-  .meta-item { flex: 1 1 40%; }
-  .audience h2 { font-size: 34px; }
+/* Concept: dusk to dawn. Dark indigo hero (reflecting on the year gone), light misty middle (clarity), dark close (commitment). */
+:root{
+  --ink:#0f1b2e; --dusk:#1c2a4a; --plum:#3b3a68;
+  --dawn:#e8b87a; --dawn2:#f2d3a6; --rose:#d99a8b;
+  --mist:#f4f6f6; --sage:#dde8e3; --paper:#fff;
+  --text:#1e2a3d; --muted:#5f6c7d; --line:#dfe6e4;
+  --serif:'Lora',Georgia,serif; --sans:'Inter',-apple-system,'Segoe UI',sans-serif;
+  --ease:cubic-bezier(.22,1,.36,1);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:var(--sans);color:var(--text);background:var(--mist);line-height:1.65;-webkit-font-smoothing:antialiased}
+a{text-decoration:none;color:inherit}
+.container{width:min(1120px,90%);margin:auto}
+:focus-visible{outline:2px solid var(--dawn);outline-offset:3px}
+h1,h2,h3,h4{font-family:var(--serif);font-weight:600;line-height:1.15;letter-spacing:-.015em}
+
+/* progress + nav */
+.progress{position:fixed;top:0;left:0;height:3px;width:0;z-index:1001;background:linear-gradient(90deg,var(--plum),var(--rose),var(--dawn))}
+.topbar{position:sticky;top:0;z-index:900;background:rgba(15,27,46,.8);backdrop-filter:blur(12px);color:#e9edf4;font-size:13px;padding:12px 0;border-bottom:1px solid rgba(255,255,255,.07)}
+.topbar .container{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+.brand{font-weight:700;letter-spacing:.14em}
+.brand i{color:var(--dawn);font-style:normal}
+.topbar span.d{color:#b9c3d4}
+
+/* buttons */
+.btn{display:inline-block;padding:15px 28px;border-radius:999px;border:0;cursor:pointer;font:600 15px var(--sans);color:var(--ink);
+  background:linear-gradient(135deg,var(--dawn2),var(--dawn) 55%,var(--rose));background-size:140% 100%;background-position:0 0;
+  box-shadow:0 10px 28px rgba(232,184,122,.28);transition:transform .3s var(--ease),box-shadow .3s,background-position .5s}
+.btn:hover{transform:translateY(-2px);background-position:100% 0;box-shadow:0 14px 32px rgba(232,184,122,.4)}
+.btn:disabled{opacity:.7;cursor:wait}
+
+/* hero */
+.hero{position:relative;overflow:hidden;color:#fff;min-height:calc(100vh - 46px);display:flex;align-items:center;padding:56px 0 70px;
+  background:linear-gradient(160deg,#0a1424 0%,var(--ink) 40%,var(--dusk) 75%,#3a3568 100%)}
+.hero .container{width:min(1360px,94%)}
+.hero .glow{position:absolute;border-radius:50%;filter:blur(70px);pointer-events:none;opacity:.55}
+.glow.a{width:500px;height:500px;right:-100px;bottom:-150px;background:radial-gradient(circle,rgba(232,184,122,.55),transparent 65%);animation:drift 16s ease-in-out infinite alternate}
+.glow.b{width:420px;height:420px;left:-120px;top:-100px;background:radial-gradient(circle,rgba(120,110,200,.4),transparent 65%);animation:drift 20s ease-in-out infinite alternate-reverse}
+@keyframes drift{to{transform:translate(-40px,-30px) scale(1.12)}}
+.hero-grid{position:relative;z-index:1;display:grid;grid-template-columns:.92fr 1.08fr;gap:52px;align-items:center}
+.eyebrow{color:var(--dawn);font-size:13.5px;font-weight:600;margin-bottom:16px;letter-spacing:.04em;text-transform:uppercase}
+h1{font-size:clamp(42px,5vw,68px);font-weight:600;letter-spacing:-.025em;line-height:1.08}
+h1 .w{display:block;overflow:hidden}
+h1 .w>span{display:block;transform:translateY(105%);animation:rise 1s var(--ease) forwards;animation-delay:var(--d)}
+h1 em{font-style:normal;font-weight:700;background:linear-gradient(100deg,var(--dawn2),var(--rose));-webkit-background-clip:text;background-clip:text;color:transparent;padding-right:.05em}
+@keyframes rise{to{transform:none}}
+.fade{opacity:0;transform:translateY(16px);animation:up .9s var(--ease) forwards;animation-delay:var(--d,0s)}
+@keyframes up{to{opacity:1;transform:none}}
+.sub{font-family:var(--serif);font-style:italic;font-size:clamp(21px,2.4vw,27px);color:var(--dawn2);margin-top:14px}
+.lead{color:#cdd6e4;font-size:16px;max-width:580px;margin:18px 0 26px}
+.meta{display:flex;flex-wrap:wrap;gap:12px;margin-bottom:28px}
+.meta div{background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.15);border-radius:12px;padding:11px 18px;font-size:12px;color:#b9c3d4;min-width:140px}
+.meta strong{display:block;font-size:15px;color:#fff;font-weight:600}
+.hero-cta-row{display:flex;flex-wrap:wrap;align-items:center;gap:18px}
+.note{font-size:13px;color:#b9c3d4;max-width:220px;line-height:1.4}
+
+.hero-card{position:relative;padding:10px;border-radius:22px;background:linear-gradient(160deg,rgba(255,255,255,.12),rgba(255,255,255,.03));border:1px solid rgba(242,211,166,.42);box-shadow:0 32px 75px rgba(3,8,18,.55);backdrop-filter:blur(10px);transition:transform .5s var(--ease)}
+.hero-card:hover{transform:translateY(-5px)}
+.hero-media{position:relative;border-radius:15px;overflow:hidden;background:var(--dusk)}
+.hero-photo{width:100%;aspect-ratio:16/10.5;object-fit:cover;display:block}
+.hero-pill{position:absolute;top:14px;left:14px;background:rgba(15,27,46,.82);backdrop-filter:blur(8px);border:1px solid rgba(242,211,166,.45);color:var(--dawn2);font-size:11px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;padding:5px 12px;border-radius:999px}
+.hero-card .who{display:flex;justify-content:space-between;align-items:center;padding:16px 8px 6px;gap:14px;flex-wrap:wrap}
+.who b{font-family:var(--serif);font-size:20px;font-weight:500}
+.who small{display:block;color:#b9c3d4;font-size:12.5px}
+.hero-stats{display:flex;gap:10px}
+.hero-stat{background:rgba(255,255,255,.06);border:1px solid rgba(242,211,166,.28);border-radius:12px;padding:8px 14px;text-align:left}
+.hero-stat strong{display:block;font-family:var(--serif);font-size:18px;color:var(--dawn2);line-height:1.15}
+.hero-stat > span{font-size:11px;color:#b9c3d4}
+
+/* generic sections */
+section{padding:92px 0}
+.head{max-width:680px;margin:0 auto 48px;text-align:center}
+.head .eyebrow{color:#a8793d}
+.head h2{font-size:clamp(30px,4.2vw,44px);color:var(--ink)}
+.head p{color:var(--muted);margin-top:14px}
+.rv{opacity:0;transform:translateY(22px);transition:opacity .8s var(--ease),transform .8s var(--ease);transition-delay:var(--d,0s)}
+.rv.on{opacity:1;transform:none}
+
+/* intro */
+.intro{background:var(--paper);text-align:center}
+.intro .in{max-width:760px;margin:auto}
+.intro h2{font-size:clamp(28px,3.8vw,40px);color:var(--ink);margin-bottom:8px}
+.intro p{color:#55627a;font-size:16.5px;margin-top:18px}
+.quote{display:inline-block;margin-top:30px;padding:16px 30px;border-radius:999px;font-family:var(--serif);font-style:italic;font-size:21px;color:var(--ink);background:linear-gradient(100deg,#fbeedb,#f6dcd3)}
+
+/* pillars: a real sequence, joined by a line that draws on scroll */
+.pillars{background:linear-gradient(180deg,var(--mist),var(--sage))}
+.pg{position:relative;display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.pg:before{content:"";position:absolute;left:8%;right:8%;top:27px;height:2px;background:linear-gradient(90deg,var(--plum),var(--rose),var(--dawn));transform:scaleX(0);transform-origin:left;transition:transform 1.6s var(--ease)}
+.pg.on:before{transform:scaleX(1)}
+.pillar{position:relative;background:var(--paper);border-radius:20px;padding:30px 26px;box-shadow:0 1px 0 var(--line),0 18px 40px rgba(15,27,46,.06);transition:transform .4s var(--ease),box-shadow .4s}
+.pillar:hover{transform:translateY(-6px);box-shadow:0 24px 50px rgba(15,27,46,.12)}
+.pn{display:grid;place-items:center;width:54px;height:54px;border-radius:50%;background:var(--ink);color:var(--dawn2);font-family:var(--serif);font-size:20px;margin-bottom:18px;box-shadow:0 0 0 6px var(--sage)}
+.pillar small{color:#a8793d;font-weight:600;font-size:13px}
+.pillar h3{font-size:30px;color:var(--ink);margin:4px 0 8px}
+.pillar>p{color:var(--muted);font-size:15px}
+.pillar ul{list-style:none;margin-top:16px}
+.pillar li{font-size:14px;color:#46546a;margin:9px 0;padding-left:20px;position:relative}
+.pillar li:before{content:"";position:absolute;left:0;top:.6em;width:8px;height:8px;border-radius:50%;background:linear-gradient(135deg,var(--dawn),var(--rose))}
+
+/* life areas */
+.life{background:var(--paper)}
+.lg{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
+.lc{display:flex;align-items:center;gap:14px;padding:20px;border-radius:16px;background:var(--mist);border:1px solid var(--line);font-weight:600;color:var(--ink);font-size:15px;transition:transform .35s var(--ease),background .35s,border-color .35s}
+.lc:hover{transform:translateY(-3px);background:#fbf1e4;border-color:var(--dawn)}
+.lc i{flex:none;width:40px;height:40px;border-radius:11px;display:grid;place-items:center;background:linear-gradient(135deg,rgba(242,211,166,.45),rgba(217,154,139,.25));color:var(--ink);transition:transform .35s var(--ease),background .35s}
+.lc i svg{width:19px;height:19px}
+.lc:hover i{transform:scale(1.08);background:linear-gradient(135deg,var(--dawn2),var(--dawn))}
+
+/* outcomes */
+.outcomes{background:var(--mist)}
+.og{display:grid;grid-template-columns:repeat(2,1fr);gap:14px 22px;max-width:860px;margin:auto}
+.oc{display:flex;gap:14px;align-items:flex-start;background:var(--paper);border-radius:14px;padding:16px 20px;color:#46546a;font-size:15px;box-shadow:0 1px 0 var(--line);transition:transform .3s var(--ease)}
+.oc:hover{transform:translateX(4px)}
+.oc b{flex:none;width:24px;height:24px;border-radius:50%;display:grid;place-items:center;background:linear-gradient(135deg,var(--dawn2),var(--dawn));color:var(--ink);font-size:13px}
+.oc.wide{grid-column:1/-1;max-width:520px;margin:0 auto;width:100%}
+.mid{margin:46px auto 0;max-width:860px;border-radius:20px;padding:28px 34px;display:flex;justify-content:space-between;align-items:center;gap:20px;flex-wrap:wrap;color:#fff;background:linear-gradient(120deg,var(--ink),var(--plum));box-shadow:0 20px 44px rgba(15,27,46,.18)}
+.mid .eyebrow{margin-bottom:2px}
+.mid p{color:#cdd6e4;font-size:14.5px}
+
+/* workbook */
+.workbook{background:var(--paper)}
+.sg{display:grid;grid-template-columns:.85fr 1.15fr;gap:60px;align-items:center}
+.wf{position:relative;max-width:320px;margin:auto;width:100%}
+.wf:before{content:"";position:absolute;inset:18px -18px -18px 18px;border-radius:16px;background:linear-gradient(145deg,var(--dawn2),var(--rose));opacity:.55;z-index:0}
+.cover{position:relative;z-index:1;aspect-ratio:3/4;border-radius:14px;background:linear-gradient(160deg,#f7f2ea,#ede6da);border:1.5px dashed #c9a46c;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:24px;color:var(--muted);font-size:13px;box-shadow:0 24px 50px rgba(15,27,46,.14);transition:transform .5s var(--ease)}
+.cover strong{color:#8f6a30;font-size:14px;margin-bottom:6px}
+.wf:hover .cover{transform:translateY(-5px) rotate(-1deg)}
+.badge{position:absolute;z-index:2;top:-12px;right:-12px;background:var(--ink);color:var(--dawn2);font-size:12px;font-weight:600;padding:6px 14px;border-radius:999px}
+.copy h2{font-size:clamp(28px,3.6vw,38px);color:var(--ink);margin-bottom:14px}
+.copy p{color:#536073;margin-bottom:14px}
+.copy .eyebrow{color:#a8793d}
+.cl{list-style:none;margin-top:8px}
+.cl li{padding:11px 0 11px 28px;border-bottom:1px solid var(--line);color:#46546a;font-size:15px;position:relative}
+.cl li:before{content:"";position:absolute;left:0;top:1.05em;width:12px;height:12px;border-radius:50%;background:linear-gradient(135deg,var(--dawn),var(--rose))}
+
+/* facilitator */
+.fac{position:relative;overflow:hidden;color:#fff;padding:100px 0;background:linear-gradient(135deg,#0a1424,var(--ink) 55%,#25305a)}
+.fac .glow{position:absolute;width:420px;height:420px;border-radius:50%;left:-100px;top:20%;background:radial-gradient(circle,rgba(232,184,122,.3),transparent 65%);filter:blur(60px)}
+.fg{position:relative;z-index:1;display:grid;grid-template-columns:380px 1fr;gap:60px;align-items:center}
+.fp{position:relative;border-radius:24px;padding:12px 0 0;overflow:hidden;border:1px solid rgba(242,211,166,.5);background:radial-gradient(ellipse at 35% 40%,rgba(232,184,122,.4),rgba(59,58,104,.4) 60%,rgba(10,20,36,.95));box-shadow:0 28px 65px rgba(3,8,18,.6);transition:transform .5s var(--ease)}
+.fp:hover{transform:translateY(-5px)}
+.fp img{width:100%;height:auto;display:block;transform:scale(1.1);transform-origin:bottom center;filter:drop-shadow(0 14px 26px rgba(3,8,18,.6))}
+.fac .copy h2{color:#fff;font-size:clamp(34px,4.4vw,48px)}
+.fac .copy p{color:#cdd6e4;font-size:15px}
+.fac .copy .eyebrow{color:var(--dawn)}
+.role{display:inline-block;color:var(--dawn2);font-size:13px;font-weight:600;padding:7px 16px;border-radius:999px;border:1px solid rgba(242,211,166,.4);background:rgba(232,184,122,.08);margin-bottom:20px}
+.fq{margin-top:22px;padding:18px 22px;border-radius:16px;border-left:3px solid var(--dawn);background:linear-gradient(90deg,rgba(232,184,122,.14),rgba(255,255,255,.02));font-family:var(--serif);font-style:italic;font-size:19px}
+.stats{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:20px}
+.stat{background:rgba(255,255,255,.05);border:1px solid rgba(242,211,166,.25);border-radius:14px;padding:16px 18px;font-size:13px;color:#b9c3d4}
+.stat strong{display:block;font-family:var(--serif);font-size:30px;font-weight:500;color:var(--dawn2);line-height:1.1}
+
+/* community */
+.community{background:var(--paper)}
+.cg{display:grid;grid-template-columns:1fr 1fr;gap:26px}
+.cc{border-radius:20px;overflow:hidden;background:var(--mist);border:1px solid var(--line);transition:transform .4s var(--ease),box-shadow .4s}
+.cc:hover{transform:translateY(-5px);box-shadow:0 22px 44px rgba(15,27,46,.1)}
+.cc .m{overflow:hidden;background:var(--ink)}
+.cc img{width:100%;aspect-ratio:16/10;object-fit:cover;object-position:center top;display:block;transition:transform .7s var(--ease)}
+.cc:hover img{transform:scale(1.04)}
+.cc div.t{padding:20px 24px}
+.cc h4{font-size:21px;color:var(--ink);margin-bottom:5px}
+.cc p{font-size:14px;color:var(--muted)}
+
+/* audience */
+.audience{background:linear-gradient(180deg,var(--sage),var(--mist))}
+.ag{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:center}
+.audience h2{font-size:clamp(32px,4.2vw,44px);color:var(--ink)}
+.audience p{color:var(--muted);margin-top:16px}
+.audience .eyebrow{color:#a8793d}
+.al{background:var(--paper);border-radius:20px;padding:12px 28px;box-shadow:0 18px 40px rgba(15,27,46,.07)}
+.al div{padding:15px 0 15px 26px;border-bottom:1px solid var(--line);font-size:15px;color:#46546a;position:relative}
+.al div:before{content:"";position:absolute;left:0;top:1.3em;width:10px;height:10px;border-radius:50%;background:linear-gradient(135deg,var(--dawn),var(--rose))}
+.al div:last-child{border:0}
+
+/* register */
+.register{position:relative;overflow:hidden;color:#fff;background:linear-gradient(160deg,var(--ink),#1a2748 60%,#33356a)}
+.register .glow{position:absolute;width:500px;height:500px;border-radius:50%;right:-160px;top:-160px;background:radial-gradient(circle,rgba(232,184,122,.3),transparent 65%);filter:blur(60px);animation:drift 18s ease-in-out infinite alternate}
+.rg{position:relative;z-index:1;display:grid;grid-template-columns:.85fr 1.15fr;gap:64px;align-items:start}
+.ri h2{font-size:clamp(34px,4.6vw,48px);margin:10px 0 14px}
+.ri p{color:#cdd6e4}
+.ev{margin-top:24px;padding-left:16px;border-left:2px solid var(--dawn);color:var(--dawn2);font-weight:600;line-height:1.8}
+.form-card{background:var(--paper);color:var(--text);padding:34px;border-radius:22px;box-shadow:0 30px 60px rgba(3,8,18,.35)}
+.form-card h3{font-size:28px;color:var(--ink);margin-bottom:6px}
+.fi{color:var(--muted);font-size:14px;margin-bottom:22px}
+.fgrid{display:grid;grid-template-columns:1fr 1fr;gap:15px}
+.field{margin-bottom:6px}.field.full{grid-column:1/-1}
+label{display:block;font-size:13px;font-weight:600;margin-bottom:6px;color:#344256}
+input,select{width:100%;padding:13px 14px;border:1px solid #d8dfdd;border-radius:10px;background:#fbfcfc;color:var(--text);font:inherit;font-size:14px;outline:none;transition:border-color .25s,box-shadow .25s,background .25s}
+input:focus,select:focus{border-color:var(--dawn);background:#fff;box-shadow:0 0 0 4px rgba(232,184,122,.2)}
+.consent{display:flex;gap:10px;align-items:flex-start;font-size:12px;color:var(--muted);margin:10px 0 20px;font-weight:400}
+.consent input{width:auto;margin-top:3px}
+.form-card .btn{width:100%}
+.fn{color:var(--muted);font-size:12px;text-align:center;margin-top:12px}
+#formMessage{display:none;margin-top:15px;background:#edf6ee;color:#24643a;padding:14px;border-radius:10px;font-size:14px}
+
+/* faq */
+.faq{background:var(--paper)}
+.fl{max-width:760px;margin:auto}
+details{border-bottom:1px solid var(--line);padding:20px 0}
+summary{color:var(--ink);font-weight:600;cursor:pointer;font-size:16px;list-style:none;display:flex;justify-content:space-between;align-items:center;gap:16px}
+summary::-webkit-details-marker{display:none}
+summary:after{content:"+";flex:none;width:30px;height:30px;border-radius:50%;display:grid;place-items:center;background:var(--mist);color:#a8793d;font-size:20px;transition:transform .35s var(--ease),background .3s}
+details[open] summary:after{transform:rotate(45deg);background:var(--dawn2)}
+details p{color:var(--muted);font-size:15px;padding-top:12px;animation:up .5s var(--ease)}
+
+/* final */
+.final{background:var(--mist)}
+.fc{max-width:920px;margin:auto;text-align:center;color:#fff;border-radius:28px;padding:64px 36px;background:radial-gradient(ellipse at 80% 15%,rgba(232,184,122,.3),transparent 50%),linear-gradient(130deg,var(--ink),var(--plum));box-shadow:0 26px 60px rgba(15,27,46,.2)}
+.fc h2{font-size:clamp(30px,4.2vw,46px);max-width:700px;margin:0 auto 16px}
+.fc p{color:#d2dae7;max-width:620px;margin:0 auto 28px}
+.fc strong{color:var(--dawn2)}
+footer{background:#0a1424;color:#9aa6b8;padding:26px 0;font-size:13px;text-align:center}
+footer strong{color:#fff}
+
+/* sticky call to action */
+.sticky{position:fixed;left:50%;bottom:18px;z-index:950;transform:translate(-50%,140%);display:flex;align-items:center;gap:14px;padding:8px 8px 8px 22px;border-radius:999px;background:rgba(15,27,46,.92);backdrop-filter:blur(12px);color:#e9edf4;font-size:13.5px;border:1px solid rgba(242,211,166,.35);box-shadow:0 16px 40px rgba(3,8,18,.4);transition:transform .6s var(--ease);white-space:nowrap}
+.sticky.show{transform:translate(-50%,0)}
+.sticky .btn{padding:11px 22px;font-size:14px}
+
+@media(max-width:960px){.float{display:none}}
+@media(max-width:820px){
+  .hero-grid,.ag,.rg,.sg,.fg,.cg{grid-template-columns:1fr;gap:36px}
+  .hero{min-height:auto;padding:56px 0 68px}
+  .hero-card,.fp{max-width:480px;margin:auto}
+  .pg{grid-template-columns:1fr}.pg:before{display:none}
+  .lg{grid-template-columns:repeat(2,1fr)}
+  .og{grid-template-columns:1fr}
+}
+@media(max-width:520px){
+  section{padding:68px 0}
+  .lg,.stats,.fgrid{grid-template-columns:1fr}
+  .field.full{grid-column:auto}
+  .topbar .container{justify-content:center;text-align:center}
+  .form-card{padding:24px 18px}
+  .mid{padding:22px 20px}
+  .sticky span{display:none}.sticky{padding:8px}
+}
+@media(prefers-reduced-motion:reduce){
+  *,*:before,*:after{animation:none!important;transition:none!important}
+  .rv,.fade{opacity:1!important;transform:none!important}
+  h1 .w>span{transform:none!important}
+  .pg:before{transform:scaleX(1)}
 }
 </style>
 </head>
-
 <body>
+
+<div class="progress" id="progress"></div>
 
 <div class="topbar">
   <div class="container">
-    <div class="brand">FINAMITE <span>·</span> SOLUTIONS</div>
-    <div>FREE LIVE MASTER SESSION · 28 DECEMBER 2026</div>
+    <div class="brand">FINAMITE <i>·</i> SOLUTIONS</div>
+    <div class="d">Free live workshop on 28 December 2026</div>
   </div>
 </div>
 
 <header class="hero">
+  <div class="glow a"></div><div class="glow b"></div>
   <div class="container hero-grid">
-
     <div>
-      <div class="eyebrow">A year-end business planning experience</div>
-
-      <h1>
-        Reflect.<br>
-        Reset.<br>
-        <span>ACT 2027.</span>
+      <div class="eyebrow fade" style="--d:.05s">A guided personal and professional planning experience</div>
+      <h1 aria-label="Reflect. Reset. ACT 2027.">
+        <span class="w"><span style="--d:.15s">Reflect. Reset.</span></span>
+        <span class="w"><span style="--d:.32s"><em>ACT 2027.</em></span></span>
       </h1>
-
-      <p class="hero-copy">
-        Before planning another year of growth, take a moment to
-        understand the business you've built, the things that need
-        to change and where you want to go next.
+      <div class="sub fade" style="--d:.55s">Create a beautiful 2027.</div>
+      <p class="lead fade" style="--d:.65s">
+        2026 had its beautiful moments, achievements, challenges and lessons.
+        Before you step into another year, give yourself three hours to
+        appreciate your journey, learn from your experiences and consciously
+        create a meaningful 2027, both personally and professionally.
       </p>
+      <div class="meta fade" style="--d:.75s">
+        <div><strong>28 December 2026</strong>Date</div>
+        <div><strong>6:30–9:30 PM IST</strong>Time</div>
+        <div><strong>Live on Zoom</strong>Free registration</div>
+      </div>
+      <div class="hero-cta-row fade" style="--d:.85s">
+        <a href="#register" class="btn">Reserve my free seat</a>
+        <div class="note">Includes a complimentary 17-page personal workbook</div>
+      </div>
+    </div>
 
-      <div class="event-meta">
-        <div class="meta-item">
-          <strong>28 December 2026</strong>
-          Date
-        </div>
-        <div class="meta-item">
-          <strong>06:30 – 09:30 PM</strong>
-          Time
-        </div>
-        <div class="meta-item">
-          <strong>Live Online</strong>
-          Mode
+    <div class="hero-card fade" style="--d:.45s">
+      <div class="hero-media">
+        <div class="hero-pill">Live Workshop · Finamite Solutions</div>
+        <img src="images/hero-session.jpg" alt="CA Arsh Gaur leading a live Finamite Solutions workshop" class="hero-photo">
+      </div>
+      <div class="who">
+        <div><b>CA Arsh Gaur</b><small>Business Profit Coach</small></div>
+        <div class="hero-stats">
+          <div class="hero-stat"><strong><span data-count="1000">1,000</span>+</strong><span>Coached</span></div>
+          <div class="hero-stat"><strong><span data-count="3">3</span>+ yrs</strong><span>Mentoring</span></div>
         </div>
       </div>
-
-      <a href="#register" class="btn">Reserve Your Free Seat →</a>
-      <div class="hero-note">No registration fee. Just 3 hours dedicated to your business.</div>
     </div>
-
-    <div class="hero-card">
-      <div class="small-label">Your business. Your clarity.</div>
-      <h3>Your next year deserves a better plan.</h3>
-      <p>
-        A practical session for service business owners who want
-        to step away from daily operations and think about the
-        bigger picture.
-      </p>
-      <div class="divider"></div>
-      <div class="host">CA Arsh Gaur</div>
-      <div class="host-sub">Business Profit Coach</div>
-      <div class="host-sub">Presented by Finamite Solutions</div>
-    </div>
-
   </div>
 </header>
 
 <section class="intro">
-  <div class="container intro-content">
-    <div class="eyebrow">A moment to pause</div>
-    <h2 style="font-family:'Playfair Display';font-size:36px;color:#101c30;">
-      You've spent the year working on your business.<br>
-      Have you spent enough time thinking about it?
-    </h2>
-    <p>
-      Between clients, team responsibilities, operations and everyday
-      decisions, business owners rarely get the space to review their
-      own progress. The end of the year is a good opportunity to pause,
-      look at the bigger picture and decide what deserves your attention next.
-    </p>
+  <div class="container in rv">
+    <div class="eyebrow" style="color:#a8793d">A moment to pause</div>
+    <h2>You spent an entire year fulfilling your responsibilities. When was the last time you paused to reflect on yourself?</h2>
+    <p>2026 may have been a beautiful year for you, but perhaps not a perfect one.</p>
+    <p>There were achievements you were proud of, challenges you overcame, mistakes you learned from and moments when you knew you could have been a better version of yourself.</p>
+    <p>Before rushing into 2027 with another list of resolutions, take a moment to understand your journey, appreciate how far you have come and decide what truly matters to you.</p>
+    <div class="quote">A beautiful year does not have to be a perfect year.</div>
   </div>
 </section>
 
 <section class="pillars">
   <div class="container">
-    <div class="section-heading">
+    <div class="head rv">
       <div class="eyebrow">The three pillars</div>
       <h2>Three steps. One clearer direction.</h2>
-      <p>
-        The session is built around three simple stages that help
-        you move from reflection to practical action.
-      </p>
+      <p>The session is built around three simple stages that help you move from reflection to practical action.</p>
     </div>
-
-    <div class="pillar-grid">
-
+    <div class="pg rv" id="pg">
       <div class="pillar">
-        <div class="pillar-number">01 / LOOK BACK</div>
-        <h3>REFLECT</h3>
-        <p>Understand where your business stands today.</p>
-        <ul>
-          <li>Review your 2026 journey.</li>
-          <li>Recognise achievements and challenges.</li>
-          <li>Identify what worked and what didn't.</li>
-        </ul>
+        <div class="pn">1</div><small>Look back</small>
+        <h3>Reflect</h3>
+        <p>Understand your 2026 journey.</p>
+        <ul><li>Celebrate your achievements.</li><li>Understand the highs and lows.</li><li>Learn from your mistakes.</li><li>Appreciate your growth.</li></ul>
       </div>
-
       <div class="pillar">
-        <div class="pillar-number">02 / THINK AGAIN</div>
-        <h3>RESET</h3>
-        <p>Rethink what deserves your time and attention.</p>
-        <ul>
-          <li>Revisit your business priorities.</li>
-          <li>Identify what to stop, start and continue.</li>
-          <li>Recognise areas that need a new approach.</li>
-        </ul>
+        <div class="pn">2</div><small>Realign</small>
+        <h3>Reset</h3>
+        <p>Rediscover what truly matters.</p>
+        <ul><li>Evaluate important areas of your life.</li><li>Identify what needs to change.</li><li>Let go of unhelpful patterns.</li><li>Create your vision for 2027.</li></ul>
       </div>
-
       <div class="pillar">
-        <div class="pillar-number">03 / MOVE FORWARD</div>
+        <div class="pn">3</div><small>Move forward</small>
         <h3>ACT</h3>
-        <p>Turn your intentions into a practical plan.</p>
-        <ul>
-          <li>Set your business priorities for 2027.</li>
-          <li>Identify key areas of action.</li>
-          <li>Prepare your first 90-day roadmap.</li>
-        </ul>
+        <p>Turn intentions into actions.</p>
+        <ul><li>Choose three meaningful priorities.</li><li>Create your first 90-day plan.</li><li>Build better habits.</li><li>Review your progress throughout 2027.</li></ul>
       </div>
+    </div>
+  </div>
+</section>
 
+<section class="life">
+  <div class="container">
+    <div class="head rv">
+      <div class="eyebrow">Eight life areas</div>
+      <h2>Success is about more than just business.</h2>
+      <p>Reflect on and intentionally design eight important areas of your life.</p>
+    </div>
+    <div class="lg">
+      <div class="lc rv" style="--d:0s"><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="7" width="18" height="13" rx="2"/><path d="M8 7V5a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2"/></svg></i>Business &amp; Career</div>
+      <div class="lc rv" style="--d:.05s"><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M22 12h-4l-3 7-4-14-3 7H2"/></svg></i>Health &amp; Energy</div>
+      <div class="lc rv" style="--d:.1s"><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg></i>Family &amp; Relationships</div>
+      <div class="lc rv" style="--d:.15s"><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M14.5 9a2.5 2.5 0 0 0-2.5-1.5c-1.5 0-2.5.8-2.5 2s1 1.8 2.5 2 2.5.8 2.5 2-1 2-2.5 2a2.5 2.5 0 0 1-2.5-1.5"/><path d="M12 6v12"/></svg></i>Money &amp; Wealth</div>
+      <div class="lc rv" style="--d:.2s"><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><polyline points="22 7 13.5 15.5 8.5 10.5 2 17"/><polyline points="16 7 22 7 22 13"/></svg></i>Personal Growth</div>
+      <div class="lc rv" style="--d:.25s"><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="5"/><path d="M12 1v2M12 21v2M4.22 4.22l1.42 1.42M18.36 18.36l1.42 1.42M1 12h2M21 12h2M4.22 19.78l1.42-1.42M18.36 5.64l1.42-1.42"/></svg></i>Peace &amp; Happiness</div>
+      <div class="lc rv" style="--d:.3s"><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><polygon points="16.24 7.76 14.12 14.12 7.76 16.24 9.88 9.88 16.24 7.76"/></svg></i>Experiences &amp; Lifestyle</div>
+      <div class="lc rv" style="--d:.35s"><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s-7-4.35-9.5-9A5.5 5.5 0 0 1 12 6.5 5.5 5.5 0 0 1 21.5 12C19 16.65 12 21 12 21z"/></svg></i>Contribution &amp; Purpose</div>
     </div>
   </div>
 </section>
 
 <section class="outcomes">
   <div class="container">
-    <div class="section-heading">
-      <div class="eyebrow">What you'll work towards</div>
-      <h2>Leave with more clarity about what comes next.</h2>
-      <p>
-        The objective is not to create another long list of goals.
-        It is to identify the things that genuinely matter.
-      </p>
+    <div class="head rv">
+      <div class="eyebrow">Expected outcomes</div>
+      <h2>What will you take away from these three hours?</h2>
+      <p>The objective is not to create another long list of resolutions. It is to leave with clarity on what genuinely matters.</p>
     </div>
+    <div class="og">
+      <div class="oc rv"><b>✓</b>A deeper understanding of your 2026 journey.</div>
+      <div class="oc rv" style="--d:.05s"><b>✓</b>Recognition of your achievements, challenges and lessons.</div>
+      <div class="oc rv" style="--d:.1s"><b>✓</b>Clarity about the eight important areas of your life.</div>
+      <div class="oc rv" style="--d:.15s"><b>✓</b>A personal vision for 2027.</div>
+      <div class="oc rv" style="--d:.2s"><b>✓</b>Your three most meaningful priorities for the year.</div>
+      <div class="oc rv" style="--d:.25s"><b>✓</b>A practical action plan for your first 90 days.</div>
+      <div class="oc wide rv" style="--d:.3s"><b>✓</b>A simple framework to review your progress throughout the year.</div>
+    </div>
+    <div class="mid rv">
+      <div>
+        <div class="eyebrow">28 December 2026, 6:30–9:30 PM IST</div>
+        <p>Reserve your complimentary seat and receive the 17-page personal workbook.</p>
+      </div>
+      <a href="#register" class="btn">Reserve my free seat</a>
+    </div>
+  </div>
+</section>
 
-    <div class="outcome-grid">
-      <div class="outcome"><span class="check">✓</span> A clearer understanding of your 2026 business performance.</div>
-      <div class="outcome"><span class="check">✓</span> Your important business challenges and bottlenecks.</div>
-      <div class="outcome"><span class="check">✓</span> A Stop–Start–Continue list for your business.</div>
-      <div class="outcome"><span class="check">✓</span> Three key priorities for the coming year.</div>
-      <div class="outcome"><span class="check">✓</span> A practical direction for your first 90 days.</div>
-      <div class="outcome"><span class="check">✓</span> A more intentional approach to business planning.</div>
+<section class="workbook">
+  <div class="container sg">
+    <div class="wf rv">
+      <div class="badge">17-page edition</div>
+      <div class="cover"><strong>Actual workbook cover</strong><span>Replace with 17-page personal workbook cover image</span></div>
+    </div>
+    <div class="copy rv" style="--d:.1s">
+      <div class="eyebrow">Complimentary with registration</div>
+      <h2>Your personal companion for 2027</h2>
+      <p>Every registered participant will receive a specially designed 17-page personal workbook to complete during the live workshop and revisit throughout 2027.</p>
+      <ul class="cl">
+        <li>Personal reflection exercises</li>
+        <li>Life reality check</li>
+        <li>2027 Life Blueprint and 90-day action plan</li>
+        <li>Weekly and monthly review templates</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section class="fac">
+  <div class="glow"></div>
+  <div class="container fg">
+    <div class="fp rv">
+      <img src="images/arsh-gaur.png?v=2" alt="CA Arsh Gaur, Business Profit Coach">
+    </div>
+    <div class="copy rv" style="--d:.1s">
+      <div class="eyebrow">Meet your workshop facilitator</div>
+      <h2>CA Arsh Gaur</h2>
+      <div class="role">Business Profit Coach | Chartered Accountant | Creator of Advanced Business Mastery</div>
+      <p>Over the last three years, Arsh has worked with more than 1,000 service business owners, helping them build profitable businesses, gain greater clarity and work towards more freedom in their lives.</p>
+      <p>He strongly believes that we build businesses to create beautiful lives, not lose out on life while building our businesses.</p>
+      <p>Reflect, Reset &amp; ACT is an initiative to help individuals pause, appreciate their journey and consciously create a meaningful year ahead.</p>
+      <div class="fq">“Let’s not just create a successful 2027. Let’s create a beautiful 2027.”</div>
+      <div class="stats">
+        <div class="stat"><strong><span data-count="1000">1,000</span>+</strong>Service business owners coached</div>
+        <div class="stat"><strong><span data-count="3">3</span>+ years</strong>Business &amp; clarity mentoring</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="community">
+  <div class="container">
+    <div class="head rv">
+      <div class="eyebrow">Real sessions, real community</div>
+      <h2>Join business owners &amp; professionals across India.</h2>
+      <p>Experience an interactive, practical three-hour live session built on real conversations, reflection, and community accountability.</p>
+    </div>
+    <div class="cg">
+      <div class="cc rv">
+        <div class="m"><img src="images/zoom-session.jpg" alt="Live interactive Zoom workshop sessions with CA Arsh Gaur"></div>
+        <div class="t"><h4>Live interactive Zoom sessions</h4><p>Focused online workshops where participants reflect, plan, and engage live from anywhere.</p></div>
+      </div>
+      <div class="cc rv" style="--d:.1s">
+        <div class="m"><img src="images/community-group.jpg" alt="Finamite Solutions workshop community with CA Arsh Gaur"></div>
+        <div class="t"><h4>A growing community of builders</h4><p>Entrepreneurs and professionals committed to building purposeful businesses and meaningful lives.</p></div>
+      </div>
     </div>
   </div>
 </section>
 
 <section class="audience">
-  <div class="container audience-grid">
-    <div>
-      <div class="eyebrow">Who should join?</div>
-      <h2>For business owners who want to build with more clarity.</h2>
-      <p>
-        Whether you've been running your business for a few years
-        or have already built a growing team, taking time to review
-        your direction is always valuable.
-      </p>
+  <div class="container ag">
+    <div class="rv">
+      <div class="eyebrow">Audience &amp; eligibility</div>
+      <h2>Who is this workshop for?</h2>
+      <p>Whether you're building a growing business or looking for deeper personal direction, taking three hours to reflect and reset is invaluable.</p>
+      <p style="font-size:14px"><strong>Note:</strong> You are welcome to attend with your spouse and reflect on the year ahead together.</p>
     </div>
-
-    <div class="audience-list">
-      <div>Service business owners and entrepreneurs.</div>
-      <div>Consultants and professional service providers.</div>
-      <div>Agency, IT and technology business owners.</div>
-      <div>Architects and interior design businesses.</div>
-      <div>Hospitality, healthcare and other service businesses.</div>
-      <div>Business owners looking for better systems, profitability and productivity.</div>
+    <div class="al rv" style="--d:.1s">
+      <div>Business owners who want to grow professionally without missing out on life.</div>
+      <div>Entrepreneurs and professionals looking for clarity and direction.</div>
+      <div>Individuals who want to learn from their experiences in 2026.</div>
+      <div>People who want to give more attention to health, family, finances and happiness.</div>
+      <div>Anyone ready to make 2027 a more intentional year.</div>
     </div>
   </div>
 </section>
 
 <section class="register" id="register">
-  <div class="container register-grid">
-
-    <div class="register-info">
+  <div class="glow"></div>
+  <div class="container rg">
+    <div class="ri rv">
       <div class="eyebrow">Your next move starts here</div>
-      <h2>Give your business three hours.</h2>
-      <p>
-        Take this opportunity to pause, reflect on your journey
-        and prepare for the year ahead.
-      </p>
-      <div class="event-line">
-        28 December 2026<br>
-        06:30 PM – 09:30 PM<br>
-        Live Online · Free Registration
-      </div>
+      <h2>Give yourself three hours.</h2>
+      <p>Take this opportunity to pause, reflect on your journey and consciously create a meaningful 2027.</p>
+      <div class="ev">28 December 2026<br>6:30–9:30 PM IST<br>Live on Zoom, free registration</div>
     </div>
 
-    <div class="form-card">
-      <h3>Reserve Your Free Seat</h3>
-      <p class="form-intro">Fill in your details to confirm your registration.</p>
-
+    <div class="form-card rv" style="--d:.1s">
+      <h3>Reserve your free seat</h3>
+      <p class="fi">Fill in your details to confirm your registration.</p>
       <form id="registrationForm">
-        <div class="form-grid">
-
+        <div class="fgrid">
+          <div class="field"><label for="name">Full Name *</label><input id="name" name="name" type="text" placeholder="Your full name" required></div>
+          <div class="field"><label for="phone">WhatsApp Number *</label><input id="phone" name="phone" type="tel" placeholder="10-digit mobile number" pattern="[0-9+\-\s]{10,16}" required></div>
+          <div class="field full"><label for="email">Email Address *</label><input id="email" name="email" type="email" placeholder="you@example.com" required></div>
+          <div class="field full"><label for="business">Business / Firm Name (Optional)</label><input id="business" name="business" type="text" placeholder="Your business or firm name"></div>
           <div class="field">
-            <label for="name">Full Name *</label>
-            <input id="name" name="name" type="text" placeholder="Your full name" required>
-          </div>
-
-          <div class="field">
-            <label for="phone">WhatsApp Number *</label>
-            <input id="phone" name="phone" type="tel"
-              placeholder="10-digit mobile number"
-              pattern="[0-9+\-\s]{10,16}" required>
-          </div>
-
-          <div class="field full">
-            <label for="email">Email Address *</label>
-            <input id="email" name="email" type="email"
-              placeholder="you@example.com" required>
-          </div>
-
-          <div class="field full">
-            <label for="business">Business / Firm Name *</label>
-            <input id="business" name="business" type="text"
-              placeholder="Your business name" required>
-          </div>
-
-          <div class="field">
-            <label for="industry">Industry *</label>
-            <select id="industry" name="industry" required>
+            <label for="industry">Industry (Optional)</label>
+            <select id="industry" name="industry">
               <option value="">Select industry</option>
               <option>Consulting / Professional Services</option>
               <option>Architecture / Interior Design</option>
@@ -801,15 +511,9 @@ footer strong { color: white; }
               <option>Other Services</option>
             </select>
           </div>
-
+          <div class="field"><label for="city">City (Optional)</label><input id="city" name="city" type="text" placeholder="Your city"></div>
           <div class="field">
-            <label for="city">City *</label>
-            <input id="city" name="city" type="text"
-              placeholder="Your city" required>
-          </div>
-
-          <div class="field">
-            <label for="turnover">Monthly Turnover</label>
+            <label for="turnover">Monthly Turnover (Optional)</label>
             <select id="turnover" name="turnover">
               <option value="">Select range</option>
               <option>Below ₹2 lakh</option>
@@ -820,9 +524,8 @@ footer strong { color: white; }
               <option>Above ₹50 lakh</option>
             </select>
           </div>
-
           <div class="field">
-            <label for="team">Team Size</label>
+            <label for="team">Team Size (Optional)</label>
             <select id="team" name="team">
               <option value="">Select team size</option>
               <option>Just me</option>
@@ -833,20 +536,11 @@ footer strong { color: white; }
               <option>Above 50 people</option>
             </select>
           </div>
-
         </div>
-
-        <label class="consent">
-          <input type="checkbox" name="consent" required>
-          <span>I agree to receive event-related updates and joining information on WhatsApp and email.</span>
-        </label>
-
-        <button class="btn" type="submit" id="submitBtn">
-          Confirm My Free Registration →
-        </button>
-
+        <label class="consent"><input type="checkbox" name="consent" required><span>I agree to receive event-related updates and joining information on WhatsApp and email.</span></label>
+        <button class="btn" type="submit" id="submitBtn">Confirm my free registration</button>
         <div id="formMessage" role="status"></div>
-        <div class="form-note">Your information will be used for event registration and related updates.</div>
+        <div class="fn">Your information will be used for event registration and related updates.</div>
       </form>
     </div>
   </div>
@@ -854,104 +548,96 @@ footer strong { color: white; }
 
 <section class="faq">
   <div class="container">
-    <div class="section-heading">
-      <div class="eyebrow">A few common questions</div>
-      <h2>Before you register</h2>
-    </div>
-
-    <div class="faq-list">
-      <details>
-        <summary>Is the session really free?</summary>
-        <p>Yes. Registration and participation in Reflect, Reset & ACT 2027 are absolutely free.</p>
-      </details>
-
-      <details>
-        <summary>Who can attend this session?</summary>
-        <p>The session is designed for service business owners, entrepreneurs and professionals who want to review their business and prepare for 2027.</p>
-      </details>
-
-      <details>
-        <summary>Will the session be online?</summary>
-        <p>Yes. The session will be conducted live online through Zoom. Joining details will be shared with registered participants.</p>
-      </details>
-
-      <details>
-        <summary>Do I need to prepare anything?</summary>
-        <p>You can simply bring a notebook, a pen and an open mind. It will also help to think about your business achievements and challenges in 2026.</p>
-      </details>
-
-      <details>
-        <summary>Will I receive the joining link?</summary>
-        <p>Yes. The Zoom joining link and event reminders will be shared with you through the contact details provided during registration.</p>
-      </details>
+    <div class="head rv"><div class="eyebrow">A few common questions</div><h2>Before you register</h2></div>
+    <div class="fl">
+      <details><summary>Is the workshop really free?</summary><p>Yes. Both the live workshop and the personal workbook are complimentary.</p></details>
+      <details><summary>Who can attend this workshop?</summary><p>Business owners, entrepreneurs and professionals who want to reflect on their personal and professional journeys and create a meaningful 2027. Spouses are welcome too.</p></details>
+      <details><summary>Do I need to prepare anything?</summary><p>You will receive a specially designed personal workbook before the workshop. We recommend taking a printout, keeping a pen handy and finding a quiet place where you can focus on yourself.</p></details>
+      <details><summary>Is this a business planning workshop?</summary><p>It is much more than that. We will reflect on eight important areas of your life, including business, health, relationships, money, personal growth and happiness.</p></details>
+      <details><summary>Will I receive the joining link?</summary><p>Yes. The Zoom joining link and event reminders will be shared with you through WhatsApp and email provided during registration.</p></details>
     </div>
   </div>
 </section>
 
-<section class="final-cta">
+<section class="final">
   <div class="container">
-    <div class="eyebrow">Make time for your business</div>
-    <h2>Don't just enter another year. Enter it with a clearer direction.</h2>
-    <p>28 December 2026 · 06:30 PM – 09:30 PM</p>
-    <a href="#register" class="btn">Reserve Your Free Seat →</a>
+    <div class="fc rv">
+      <div class="eyebrow">Let’s create a beautiful 2027 together</div>
+      <h2>Give yourself the gift of three hours.</h2>
+      <p>Before another year begins, take a moment to celebrate how far you have come, learn from your experiences and decide how you want to live the year ahead.<br><br><strong>28 December 2026, 6:30–9:30 PM IST, live on Zoom</strong></p>
+      <a href="#register" class="btn">Reserve my free seat</a>
+    </div>
   </div>
 </section>
 
 <footer>
-  <div class="container">
-    <strong>CA Arsh Gaur</strong> · Finamite Solutions<br>
-    © 2026 Finamite Solutions. All rights reserved.
-  </div>
+  <div class="container"><strong>CA Arsh Gaur</strong> · Finamite Solutions<br>© 2026 Finamite Solutions. All rights reserved.</div>
 </footer>
 
+<div class="sticky" id="sticky"><span>Free live workshop · 28 Dec, 6:30 PM IST</span><a href="#register" class="btn">Reserve my seat</a></div>
+
 <script>
-const form = document.getElementById('registrationForm');
-const message = document.getElementById('formMessage');
-const button = document.getElementById('submitBtn');
+const $=s=>document.querySelector(s);
+const bar=$('#progress'), sticky=$('#sticky'), hero=$('.hero'), reg=$('#register');
 
-/*
-  IMPORTANT:
-  Connect your Google Apps Script, CRM or form backend here.
-  Do not publish this page as a working registration form
-  until the endpoint is configured and tested.
-*/
-const FORM_ENDPOINT = "";
+// scroll progress + sticky CTA (visible after hero, hidden over the form)
+function onScroll(){
+  const h=document.documentElement.scrollHeight-innerHeight;
+  if(h>0) bar.style.width=Math.min(100,scrollY/h*100)+'%';
+  const past=scrollY>hero.offsetHeight-120;
+  const rr=reg.getBoundingClientRect();
+  const overForm=rr.top<innerHeight*.7 && rr.bottom>0;
+  sticky.classList.toggle('show',past&&!overForm);
+}
+addEventListener('scroll',onScroll,{passive:true}); onScroll();
 
-form.addEventListener('submit', async function(e) {
+// reveal on scroll, plus pillar line draw
+const io='IntersectionObserver' in window ? new IntersectionObserver((es,o)=>{
+  es.forEach(e=>{ if(e.isIntersecting){ e.target.classList.add('on'); o.unobserve(e.target);} });
+},{threshold:.12,rootMargin:'0px 0px -40px 0px'}) : null;
+document.querySelectorAll('.rv').forEach(el=>io?io.observe(el):el.classList.add('on'));
+
+// count-up numbers (final value is already in the markup as a fallback)
+const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+function count(el){
+  const end=+el.dataset.count, t0=performance.now(), dur=1600;
+  (function f(t){
+    const p=Math.min(1,(t-t0)/dur), v=Math.round(end*(1-Math.pow(1-p,3)));
+    el.textContent=end>=1000?v.toLocaleString('en-IN'):v;
+    if(p<1) requestAnimationFrame(f);
+  })(t0);
+}
+if(io && !reduce){
+  const co=new IntersectionObserver((es,o)=>es.forEach(e=>{if(e.isIntersecting){count(e.target);o.unobserve(e.target);}}),{threshold:.6});
+  document.querySelectorAll('[data-count]').forEach(el=>{el.textContent='0';co.observe(el);});
+}
+
+// registration form
+const form=$('#registrationForm'), message=$('#formMessage'), button=$('#submitBtn');
+const FORM_ENDPOINT="https://script.google.com/macros/s/AKfycbxsGCde4Fy80Jb9vMp7xLzpFlORAmsdm75ZuqU9a_5HhSndcv14ria0JWbTyX0W8sU2CQ/exec";
+form.addEventListener('submit',async e=>{
   e.preventDefault();
-
-  if (!form.reportValidity()) return;
-
-  if (!FORM_ENDPOINT) {
-    message.style.display = 'block';
-    message.textContent =
-      'The registration form is ready, but the registration system has not yet been connected. Please configure the form endpoint before publishing.';
+  if(!form.reportValidity()) return;
+  if(!FORM_ENDPOINT){
+    message.style.display='block';
+    message.textContent='The registration form is ready, but the registration system has not yet been connected. Please configure the form endpoint before publishing.';
     return;
   }
-
-  button.disabled = true;
-  button.textContent = 'Submitting...';
-
-  try {
-    const formData = new FormData(form);
-    const response = await fetch(FORM_ENDPOINT, {
-      method: 'POST',
-      body: formData
-    });
-
-    if (!response.ok) throw new Error('Submission failed');
-
-    window.location.href = 'thank-you.html';
-
-  } catch (error) {
-    message.style.display = 'block';
-    message.textContent =
-      'We could not submit your registration. Please try again.';
-    button.disabled = false;
-    button.textContent = 'Confirm My Free Registration →';
+  button.disabled=true; button.textContent='Submitting...';
+  try{
+    const r=await fetch(FORM_ENDPOINT,{method:'POST',body:new FormData(form)});
+    if(!r.ok) throw new Error('Submission failed');
+    const res=await r.json();
+    if(res.status!=='success') throw new Error(res.message||'Submission failed');
+    form.reset();
+    message.style.display='block';
+    message.textContent='Thank you! Your free seat for Reflect, Reset & ACT 2027 is confirmed. Joining details will be shared on WhatsApp and email.';
+  }catch(err){
+    message.style.display='block';
+    message.textContent='We could not submit your registration. Please try again.';
   }
+  button.disabled=false; button.textContent='Confirm my free registration';
 });
 </script>
-
 </body>
 </html>
