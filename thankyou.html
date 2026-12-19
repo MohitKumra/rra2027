@@ -211,8 +211,27 @@ footer strong{color:#fff}
   }
 }
 </style>
+<!-- Meta Pixel Code -->
+<script>
+!function(f,b,e,v,n,t,s)
+{if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+n.queue=[];t=b.createElement(e);t.async=!0;
+t.src=v;s=b.getElementsByTagName(e)[0];
+s.parentNode.insertBefore(t,s)}(window, document,'script',
+'https://connect.facebook.net/en_US/fbevents.js');
+fbq('init', '349400664091046');
+fbq('track', 'PageView');
+if (!sessionStorage.getItem('rra2027_reg_tracked')) {
+  fbq('track', 'CompleteRegistration', { content_name: 'RRA 2027 Workshop', status: true });
+  sessionStorage.setItem('rra2027_reg_tracked', '1');
+}
+</script>
+<!-- End Meta Pixel Code -->
 </head>
 <body>
+<noscript><img height="1" width="1" style="display:none" src="https://www.facebook.com/tr?id=349400664091046&ev=PageView&noscript=1" alt=""/></noscript>
 
 <div class="topbar">
   <div class="container">
@@ -255,7 +274,7 @@ footer strong{color:#fff}
       </p>
 
       <div class="actions">
-        <a href="https://chat.whatsapp.com/IeJK0aZPgZdDdbwi4WZvA0" target="_blank" rel="noopener noreferrer" class="btn">Join WhatsApp Community →</a>
+        <a href="https://chat.whatsapp.com/IeJK0aZPgZdDdbwi4WZvA0" target="_blank" rel="noopener noreferrer" class="btn" id="waBtn">Join WhatsApp Community →</a>
         <a href="index.html" class="btn-ghost">← Back to Workshop Page</a>
       </div>
 
@@ -278,6 +297,11 @@ if (name) {
   const first = name.split(/\s+/)[0];
   document.getElementById('heading').textContent = `You're In, ${first}!`;
 }
+document.getElementById('waBtn')?.addEventListener('click', () => {
+  if (typeof fbq === 'function') {
+    fbq('track', 'Contact', { content_name: 'RRA 2027 WhatsApp Community' });
+  }
+});
 </script>
 </body>
 </html>
