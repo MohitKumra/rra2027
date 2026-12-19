@@ -224,6 +224,7 @@ s.parentNode.insertBefore(t,s)}(window, document,'script',
 fbq('init', '349400664091046');
 fbq('track', 'PageView');
 if (!sessionStorage.getItem('rra2027_reg_tracked')) {
+  fbq('track', 'Lead', { content_name: 'RRA 2027 Workshop' });
   fbq('track', 'CompleteRegistration', { content_name: 'RRA 2027 Workshop', status: true });
   sessionStorage.setItem('rra2027_reg_tracked', '1');
 }
