@@ -701,7 +701,7 @@ document.querySelectorAll('.faq-btn').forEach(btn=>{
 
 // registration form
 const form=$('#registrationForm'), message=$('#formMessage'), button=$('#submitBtn');
-const FORM_ENDPOINT="https://script.google.com/macros/s/AKfycbz-F2Qb1__Px7J7g5PivvhIlEI5kX56zweH5SoAtIk-Su4LMmumm8X3ni5lrzzsfaC71g/exec";
+const FORM_ENDPOINT="https://script.google.com/macros/s/AKfycbyrIDRbEL0T3w5eQPw-EUFSeWzw0rXkx313Y7gsccQyqJ2hHSWcGd6ihH3Uil1DGDCthA/exec";
 form.addEventListener('submit',async e=>{
   e.preventDefault();
   if(!form.reportValidity()) return;
@@ -711,16 +711,22 @@ form.addEventListener('submit',async e=>{
     return;
   }
   button.disabled=true; button.textContent='Submitting...';
+  message.style.display='none';
   try{
     const fd=new FormData(form);
     const guestName=(fd.get('name')||'').toString().trim();
     const r=await fetch(FORM_ENDPOINT,{method:'POST',body:fd});
     if(!r.ok) throw new Error('Submission failed');
     const res=await r.json();
-    if(res.status!=='success') throw new Error(res.message||'Submission failed');
-    form.reset();
-    window.location.href=guestName?`thankyou.html?name=${encodeURIComponent(guestName)}`:'thankyou.html';
-    return;
+    if(res.status==='already_registered'){
+      message.style.display='block';
+      message.textContent='You are already registered with this email address or WhatsApp number.';
+    }else{
+      if(res.status!=='success') throw new Error(res.message||'Submission failed');
+      form.reset();
+      window.location.href=guestName?`thankyou.html?name=${encodeURIComponent(guestName)}`:'thankyou.html';
+      return;
+    }
   }catch(err){
     message.style.display='block';
     message.textContent='We could not submit your registration. Please try again.';
