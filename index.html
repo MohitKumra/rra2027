@@ -537,7 +537,7 @@ fbq('track', 'ViewContent', { content_name: 'RRA 2027 Workshop Landing Page' });
       <form id="registrationForm">
         <div class="fgrid">
           <div class="field"><label for="name">Full Name *</label><input id="name" name="name" type="text" placeholder="Your full name" required></div>
-          <div class="field"><label for="phone">WhatsApp Number *</label><input id="phone" name="phone" type="tel" placeholder="10-digit mobile number" pattern="[0-9+\-\s]{10,16}" required></div>
+          <div class="field"><label for="phone">WhatsApp Number *</label><input id="phone" name="phone" type="tel" inputmode="numeric" maxlength="10" placeholder="10-digit mobile number" pattern="[0-9]{10}" title="Enter a 10-digit mobile number (no spaces or +91)" required></div>
           <div class="field full"><label for="email">Email Address *</label><input id="email" name="email" type="email" placeholder="you@example.com" required></div>
           <div class="field">
             <label for="industry">Industry (Optional)</label>
@@ -700,7 +700,13 @@ document.querySelectorAll('.faq-btn').forEach(btn=>{
 });
 
 // registration form
-const form=$('#registrationForm'), message=$('#formMessage'), button=$('#submitBtn');
+const form=$('#registrationForm'), message=$('#formMessage'), button=$('#submitBtn'), phoneInput=$('#phone');
+phoneInput.addEventListener('input',()=>{
+  let d=phoneInput.value.replace(/\D/g,'');
+  if(d.length>10 && d.startsWith('91')) d=d.slice(2);
+  if(d.length>10 && d.startsWith('0')) d=d.slice(1);
+  phoneInput.value=d.slice(0,10);
+});
 const FORM_ENDPOINT="https://script.google.com/macros/s/AKfycbyrIDRbEL0T3w5eQPw-EUFSeWzw0rXkx313Y7gsccQyqJ2hHSWcGd6ihH3Uil1DGDCthA/exec";
 form.addEventListener('submit',async e=>{
   e.preventDefault();
